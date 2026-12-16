@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>مراجعة ريادة الأعمال · أسئلة MCQ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-size='38' font-family='sans-serif' font-weight='700' fill='%23fff' text-anchor='middle'%3E%D8%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-row">
+    <h1 class="brand">مراجعة ريادة الأعمال</h1>
+    <div class="tabs">
+      <button class="tab is-active" id="tabHome" type="button">الأجزاء</button>
+      <button class="tab" id="tabQuiz" type="button">الأسئلة</button>
+      <button class="tab" id="tabMistakes" type="button">الأخطاء <span class="badge" id="mistakeBadge">0</span></button>
+    </div>
+  </div>
+  <div class="meta">
+    <span id="counter">…</span>
+    <span id="answeredCount" class="muted">…</span>
+  </div>
+  <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+</header>
+
+<main>
+  <section id="homeView">
+    <div class="home-head">
+      <h2>الأجزاء</h2>
+      <p class="muted" id="homeSummary"></p>
+    </div>
+    <div class="lectures" id="lectureList"></div>
+    <div class="pagefoot">
+      <a class="foot-btn hub" href="https://mahmedbbvb.github.io/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v9.2c0 .5.4.8.9.8h10.2c.5 0 .9-.3.9-.8V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>كل المواد</span>
+      </a>
+      <button id="aboutBtnHome" type="button" class="foot-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="11.1" y="10.4" width="1.9" height="6.4" rx=".95" fill="currentColor"/><circle cx="12.05" cy="7.7" r="1.15" fill="currentColor"/></svg>
+        <span>عن التطبيق</span>
+      </button>
+      <button id="clearBtnHome" type="button" class="foot-btn danger">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 7h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M9.4 7V5.2c0-.7.6-1.2 1.2-1.2h2.8c.7 0 1.2.5 1.2 1.2V7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6.6 7.4l.8 11c.05.7.6 1.2 1.3 1.2h6.6c.7 0 1.25-.5 1.3-1.2l.8-11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>مسح البيانات</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="quizView" hidden>
+    <div class="qhead">
+      <span class="qchip" id="qChip">Q1</span>
+      <span class="qchip lec" id="qLec">P1</span>
+      <span class="qchip" id="qPos">1 / 50</span>
+    </div>
+    <div class="qcard">
+      <p class="qtext" id="qText"></p>
+    </div>
+    <div class="options" id="options" role="group" aria-label="الاختيارات"></div>
+    <p class="feedback" id="feedback" aria-live="polite"></p>
+    <p class="qex" id="qEx" hidden></p>
+    <div class="pagefoot">
+      <a class="foot-btn hub" href="https://mahmedbbvb.github.io/">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v9.2c0 .5.4.8.9.8h10.2c.5 0 .9-.3.9-.8V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>كل المواد</span>
+      </a>
+      <button id="aboutBtn" type="button" class="foot-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="11.1" y="10.4" width="1.9" height="6.4" rx=".95" fill="currentColor"/><circle cx="12.05" cy="7.7" r="1.15" fill="currentColor"/></svg>
+        <span>عن التطبيق</span>
+      </button>
+      <button id="clearBtn" type="button" class="foot-btn danger">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 7h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M9.4 7V5.2c0-.7.6-1.2 1.2-1.2h2.8c.7 0 1.2.5 1.2 1.2V7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6.6 7.4l.8 11c.05.7.6 1.2 1.3 1.2h6.6c.7 0 1.25-.5 1.3-1.2l.8-11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>مسح البيانات</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="mistakesView" hidden>
+    <div class="mistakes-head">
+      <h2>الأخطاء</h2>
+      <p id="mistakesSummary" class="muted"></p>
+    </div>
+    <div class="filters" id="mistakeFilters"></div>
+    <div id="mistakesList" class="mistakes-list"></div>
+  </section>
+</main>
+
+<nav class="navbar" id="navbar">
+  <button id="prevBtn" type="button" class="nav-btn">السابق</button>
+  <button id="nextBtn" type="button" class="nav-btn primary">التالي</button>
+</nav>
+
+<div class="modal" id="clearModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h2 id="modalTitle">مسح كل البيانات؟</h2>
+    <p>سيتم حذف كل إجاباتك وتقدمك في السبعة أجزاء من هذا الجهاز. لا يمكن التراجع عن ذلك.</p>
+    <div class="modal-actions">
+      <button id="cancelClear" type="button" class="nav-btn">إلغاء</button>
+      <button id="confirmClear" type="button" class="nav-btn danger">مسح كل شيء</button>
+    </div>
+  </div>
+</div>
+<div class="modal intro-modal" id="introModal" hidden>
+  <div class="modal-card intro-card" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div class="intro-warn">
+      <svg viewBox="0 0 64 60" width="60" height="56" role="img" aria-label="تنبيه" focusable="false">
+        <path d="M32 5 L59 54 H5 Z" fill="#ea580c" stroke="#ea580c" stroke-width="7" stroke-linejoin="round"/>
+        <rect x="29.4" y="20" width="5.2" height="18" rx="2.6" fill="#ffffff"/>
+        <circle cx="32" cy="46" r="3.1" fill="#ffffff"/>
+      </svg>
+    </div>
+    <h2 id="introTitle">قبل ما تدخل</h2>
+    <p class="intro-line">اللهم إنا نسألك التوفيق والسداد</p>
+    <p class="intro-line">اللهم لا سهل إلا ما جعله سهلا وأنت تجعل الحزن إذا شئت سهلا</p>
+    <p class="intro-line">اللهم اشرح لنا صدورنا ويسر لنا أمورنا وارزقنا الفهم والحفظ وسرعة الاستيعاب</p>
+    <p class="intro-line">اللهم ذكرنا ما نسينا وعلمنا ما جهلنا وثبت في قلوبنا ما قرأناه</p>
+    <p class="intro-line">اللهم وفقنا في امتحاناتنا كلها وارزقنا النجاح وعدي السنة دي علينا على خير</p>
+    <p class="intro-line">اللهم ارحم تعب أهلنا فينا وفرحهم بينا وارزقنا برهم</p>
+    <p class="intro-line">اللهم آمين</p>
+    <p class="intro-highlight">وصلي على النبي <img class="saw" src="saw.png" alt="ﷺ" width="26" height="24"></p>
+    <button id="introOk" type="button" class="nav-btn primary intro-ok">متابعة</button>
+  </div>
+</div>
+<div class="modal" id="aboutModal" hidden>
+  <div class="modal-card intro-card about-card" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <h2 id="aboutTitle">عن التطبيق</h2>
+    <p class="intro-line">ريادة الأعمال: 350 سؤال اختيار من متعدد في 7 أجزاء، كلها من ملف بنك أسئلة الامتحان النهائي زي ما هي.</p>
+    <p class="intro-line">الإجابات الصح مكتوبة في الملف نفسه في سطر ANSWER بعد كل سؤال، فمفيش تخمين.</p>
+    <p class="intro-line">ترتيب الأسئلة والاختيارات بيتغيّر كل مرة تفتح التطبيق، عشان تحفظ السؤال مش مكانه.</p>
+    <p class="intro-line">الشرح تحت السؤال بيظهر بس في الأسئلة اللي فيها NOT أو EXCEPT، لأن دي أكتر حاجة بتتلخبط فيها.</p>
+    <p class="intro-line">إجاباتك وتقدمك محفوظين على الجهاز ده بس، مفيش حساب ولا سيرفر.</p>
+    <p class="intro-highlight">وصلي على النبي <img class="saw" src="saw.png" alt="ﷺ" width="26" height="24"></p>
+    <div class="about-actions">
+      <button id="aboutClose" type="button" class="nav-btn primary">تمام</button>
+      <button id="aboutShowIntro" type="button" class="nav-btn">اعرض رسالة الدخول</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
