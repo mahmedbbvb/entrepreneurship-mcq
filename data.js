@@ -3918,7 +3918,7 @@ window.APP_DATA = {
     },
     {
      "n": "350",
-     "q": "Which of the following is an example of a fixed cost?  1-Mention the importance of innovation 2-Enumerate the Four Key Elements of Entrepreneurship 3-Enumerate different Types of Entrepreneurs 4-Enumerate the common characteristics of entrepreneurship 5- Enumerate the benefits of entrepreneurship to the national economy 6- Enumerate the Benefits of Establishing an Entrepreneurial Enterprise 7-Mention the Problems of Entrepreneurial Enterprises 8-Enumerate the Stages of the creative process 9-Mention the different Techniques to Develop the Entrepreneur's Ability to Generate Creative Ideas 10-Enumerate the different Components of a business plan 11-Mention the Important of business plans 12-enumerate the primary sources for gathering data 13-Mention the different Characteristics of a Marketing Plan 14-Mention different Objectives of a Financial Plan 15-Mention different Characteristics of a Financial Plan 16-Enumerate the elements of a financial plan 17- Mention customer relationships ensure the survival and success of any businesses 18- Enumerate the components of a Feasibility Analysis 19- Explain Entrepreneurial Life Cycle",
+     "q": "Which of the following is an example of a fixed cost?",
      "o": [
       "Salaries and rents",
       "Raw material costs",
