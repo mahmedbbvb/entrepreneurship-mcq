@@ -91,7 +91,7 @@
 
   function shortName(sec) { return 'P' + sec.num; }
 
-  function label(i) { return 'abcd'.charAt(i) + ')'; }
+  function label(i) { return 'ABCD'.charAt(i) + ')'; }
 
   function ansOf(sec) { return state.answers[sec.id] || {}; }
 
@@ -345,14 +345,16 @@
 
     el.options.innerHTML = '';
     var ord = optOrder[sec.id + ':' + qi] || q.o.map(function (_, k) { return k; });
-    ord.forEach(function (k) {
+    var correctPos = ord.indexOf(q.a);
+    if (correctPos < 0) correctPos = q.a;
+    ord.forEach(function (k, pos) {
       var text = q.o[k];
       var b = document.createElement('button');
       b.type = 'button';
       b.className = 'opt';
       var ol = document.createElement('span');
       ol.className = 'ol';
-      ol.textContent = label(k);
+      ol.textContent = label(pos);
       var ot = document.createElement('span');
       ot.className = 'ot';
       ot.innerHTML = text;
@@ -377,7 +379,7 @@
     } else {
       el.feedback.className = 'feedback no';
       el.feedback.innerHTML = 'إجابة خاطئة · الصح <span class="en">' +
-        label(q.a) + ' ' + q.o[q.a] + '</span>';
+        label(correctPos) + ' ' + q.o[q.a] + '</span>';
     }
 
     if (q.ex) {
@@ -512,13 +514,11 @@
 
       var c = document.createElement('div');
       c.className = 'm-chosen';
-      c.innerHTML = 'اخترت <span class="en">' + label(it.chosen) + ' ' +
-        it.q.o[it.chosen] + '</span>';
+      c.innerHTML = 'اخترت <span class="en">' + it.q.o[it.chosen] + '</span>';
 
       var r = document.createElement('div');
       r.className = 'm-right';
-      r.innerHTML = 'الصح <span class="en">' + label(it.q.a) + ' ' +
-        it.q.o[it.q.a] + '</span>';
+      r.innerHTML = 'الصح <span class="en">' + it.q.o[it.q.a] + '</span>';
 
       body.appendChild(t);
       body.appendChild(qt);
