@@ -260,12 +260,7 @@
       top.className = 'lec-top';
       var title = document.createElement('span');
       title.className = 'lec-title';
-      title.appendChild(document.createTextNode('الجزء '));
-      var num = document.createElement('bdi');
-      num.setAttribute('dir', 'ltr');
-      num.textContent = sec.num;
-      title.appendChild(num);
-      title.appendChild(document.createTextNode(': ' + sec.name));
+      title.textContent = sec.name;
       var count = document.createElement('span');
       count.className = 'lec-count';
       count.textContent = n + ' سؤال';
@@ -316,7 +311,7 @@
     if (typeof qi === 'number') {
       state.cur[sec.id] = clamp(qi, 0, sec.q.length - 1);
     } else if (typeof state.cur[sec.id] !== 'number') {
-      state.cur[sec.id] = 0;
+      state.cur[sec.id] = viewOrder[sec.id][0];
     }
     save();
     renderQuiz();
