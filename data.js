@@ -17,7 +17,22 @@ window.APP_DATA = {
       "Innovation",
       "Mimicry"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "milestone",
+       "علامة فارقة / محطة أساسية"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "imitation",
+       "التقليد"
+      ]
+     ],
+     "explain": "الابتكار (Innovation) هو المحطة الأساسية في ريادة الأعمال، لأن الريادي بيجيب حاجة جديدة مش مجرد تقليد أو نسخ للي موجود."
     },
     {
      "n": "2",
@@ -29,7 +44,26 @@ window.APP_DATA = {
       "People management."
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "self-assessment",
+       "تقييم ذاتي"
+      ],
+      [
+       "forecasting",
+       "التنبؤ"
+      ],
+      [
+       "venture capital",
+       "رأس المال المخاطر"
+      ],
+      [
+       "people management",
+       "إدارة الأفراد"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادي بيقيّم مهاراته هو (تصميم منتج، تنبؤ، إدارة ناس). رأس المال المخاطر (Venture Capital) مش مهارة شخصية، ده تمويل بتجيبه من مستثمرين."
     },
     {
      "n": "3",
@@ -40,7 +74,22 @@ window.APP_DATA = {
       "To describe the organization's legal structure",
       "To define employee roles"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "business plan",
+       "خطة العمل"
+      ],
+      [
+       "roadmap",
+       "خريطة طريق"
+      ],
+      [
+       "business development",
+       "تطوير الأعمال"
+      ]
+     ],
+     "explain": "خطة العمل خريطة طريق للفكرة: بتبيّن فين رايح وإزاي. مش خطة تسويق بس ولا وصف هيكل قانوني."
     },
     {
      "n": "4",
@@ -51,7 +100,22 @@ window.APP_DATA = {
       "To determine organizational resources",
       "To forecast industry trends"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "feasibility analysis",
+       "تحليل الجدوى"
+      ],
+      [
+       "viability",
+       "قابلية الاستمرار"
+      ],
+      [
+       "business idea",
+       "فكرة المشروع"
+      ]
+     ],
+     "explain": "تحليل الجدوى بيجاوب سؤال واحد: الفكرة دي تنفع تتنفّذ وتكسب ولا لأ؟ وده قبل ما تصرف وقت وفلوس."
     },
     {
      "n": "5",
@@ -63,7 +127,26 @@ window.APP_DATA = {
       "Strategic"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "planning",
+       "التخطيط"
+      ],
+      [
+       "protective",
+       "حِمايي"
+      ],
+      [
+       "affirmative",
+       "تأكيدي"
+      ],
+      [
+       "strategic",
+       "استراتيجي"
+      ]
+     ],
+     "explain": "السؤال بالنفي: أغراض التخطيط حِمايي وتأكيدي واستراتيجي. «تحليلي» مش من أغراض التخطيط المذكورة."
     },
     {
      "n": "6",
@@ -74,7 +157,18 @@ window.APP_DATA = {
       "During establishing.",
       "After 1 year."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "visibility analysis",
+       "تحليل الرؤية / الوضوح"
+      ],
+      [
+       "before start",
+       "قبل البدء"
+      ]
+     ],
+     "explain": "تحليل الرؤية بيتعمل قبل ما تبدأ، عشان تشوف الصورة كاملة وانت لسه بتخطط، مش بعد ما تصرف."
     },
     {
      "n": "7",
@@ -85,7 +179,18 @@ window.APP_DATA = {
       "After the business is launched",
       "After resource allocation"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "feasibility analysis",
+       "تحليل الجدوى"
+      ],
+      [
+       "ideation",
+       "توليد الأفكار"
+      ]
+     ],
+     "explain": "الجدوى بتتعمل بدري في مرحلة توليد الأفكار، عشان تفلتر الأفكار الغلط قبل أي استثمار."
     },
     {
      "n": "8",
@@ -96,7 +201,18 @@ window.APP_DATA = {
       "Risk assessment strategies",
       "Demographic analysis"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "executive summary",
+       "الملخص التنفيذي"
+      ],
+      [
+       "mission statement",
+       "بيان الرسالة / المهمة"
+      ]
+     ],
+     "explain": "الملخص التنفيذي أول جزء في الخطة، وفيه رسالة المنظمة (Mission) باختصار. الأرقام التفصيلية بتيجي في الأقسام اللي بعدها."
     },
     {
      "n": "9",
@@ -107,7 +223,22 @@ window.APP_DATA = {
       "Pessimism",
       "Procrastination"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "risk-taking",
+       "تحمّل المخاطرة"
+      ],
+      [
+       "indecisiveness",
+       "التردد"
+      ],
+      [
+       "procrastination",
+       "التسويف"
+      ]
+     ],
+     "explain": "الريادي الناجح بياخد مخاطرة محسوبة. التردد والتسويف والتشاؤم كلهم صفات عكسية."
     },
     {
      "n": "10",
@@ -119,7 +250,22 @@ window.APP_DATA = {
       "Financial Feasibility"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "feasibility analysis",
+       "تحليل الجدوى"
+      ],
+      [
+       "product/service feasibility",
+       "جدوى المنتج"
+      ],
+      [
+       "financial feasibility",
+       "الجدوى المالية"
+      ]
+     ],
+     "explain": "السؤال بالنفي: مكوّنات الجدوى هي المنتج والتنظيم والصناعة/السوق والمالية. «جدوى المنافسين» مش مكوّن منفصل، المنافسين بيتحسبوا جوه جدوى السوق."
     },
     {
      "n": "11",
@@ -130,7 +276,22 @@ window.APP_DATA = {
       "To safeguard against resource wastage",
       "To create new product ideas"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "resource wastage",
+       "إهدار الموارد"
+      ],
+      [
+       "safeguard",
+       "حماية"
+      ],
+      [
+       "business idea",
+       "فكرة المشروع"
+      ]
+     ],
+     "explain": "الجدوى بتحميك من إهدار الموارد على فكرة ضعيفة. تقييم ظروف السوق جزء منها، بس دورها الأساسي الحماية من الإهدار."
     },
     {
      "n": "12",
@@ -141,7 +302,22 @@ window.APP_DATA = {
       "Industry/Target Market Feasibility",
       "Product/Service Feasibility"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "demographics",
+       "الخصائص السكانية"
+      ],
+      [
+       "buying behavior",
+       "سلوك الشراء"
+      ],
+      [
+       "product/service feasibility",
+       "جدوى المنتج"
+      ]
+     ],
+     "explain": "اللي بيسأل عن العملاء وخصائصهم وسلوكهم في الشراء هو جدوى المنتج/الخدمة، لأنها بتقيس هل الناس عايزة الحاجة دي ولا لأ."
     },
     {
      "n": "13",
@@ -152,7 +328,22 @@ window.APP_DATA = {
       "To identify competitors",
       "To establish management prowess"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "desirability",
+       "مدى الرغبة فيها"
+      ],
+      [
+       "demand",
+       "الطلب"
+      ],
+      [
+       "product/service feasibility",
+       "جدوى المنتج"
+      ]
+     ],
+     "explain": "جدوى المنتج بتسأل: هل المنتج مرغوب فيه؟ وفيه طلب عليه؟ الميزانية والمنافسين بييجوا في تحليلات تانية."
     },
     {
      "n": "14",
@@ -163,7 +354,22 @@ window.APP_DATA = {
       "A multinational tech company",
       "A government agency"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "small enterprise",
+       "مشروع صغير"
+      ],
+      [
+       "multinational",
+       "متعدد الجنسيات"
+      ],
+      [
+       "employees",
+       "موظفين"
+      ]
+     ],
+     "explain": "المشروع الصغير: ملكية مستقلة وعدد موظفين قليل وحجم مبيعات محدود. المخبز المحلي بـ15 موظف مثال واضح، أما السلسلة العالمية والشركة متعددة الجنسيات فمش صغيرة."
     },
     {
      "n": "15",
@@ -174,7 +380,18 @@ window.APP_DATA = {
       "Organizational risks",
       "Financial budgets"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "business description",
+       "وصف المشروع"
+      ],
+      [
+       "product or service",
+       "المنتج أو الخدمة"
+      ]
+     ],
+     "explain": "قسم وصف المشروع بيتكلم عن المنتج أو الخدمة نفسها: إيه هي وبتعمل إيه. التسويق والميزانية أقسام تانية."
     },
     {
      "n": "16",
@@ -185,7 +402,22 @@ window.APP_DATA = {
       "To outline the business's objectives and strategy",
       "To decide the company's dress code"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "objective",
+       "هدف"
+      ],
+      [
+       "strategy",
+       "استراتيجية"
+      ],
+      [
+       "business plan",
+       "خطة العمل"
+      ]
+     ],
+     "explain": "هدف خطة العمل إنها تحدد أهداف المشروع والاستراتيجية اللي هووصل بيها. مش قرارات إدارية صغيرة زي اللبس أو الأجازات."
     },
     {
      "n": "17",
@@ -196,7 +428,30 @@ window.APP_DATA = {
       "Strategies, Weaknesses, Objectives, Targets",
       "Skills, Workflows, Opportunities, Techniques"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "SWOT",
+       "تحليل سوات"
+      ],
+      [
+       "strengths",
+       "نقاط القوة"
+      ],
+      [
+       "weaknesses",
+       "نقاط الضعف"
+      ],
+      [
+       "opportunities",
+       "الفرص"
+      ],
+      [
+       "threats",
+       "التهديدات"
+      ]
+     ],
+     "explain": "SWOT = Strengths وWeaknesses وOpportunities وThreats. أي كلمة تانية في الاختيارات (Options, Targets, Techniques) غلط."
     },
     {
      "n": "18",
@@ -207,7 +462,26 @@ window.APP_DATA = {
       "Entrepreneurship",
       "stagnation"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "entrepreneurship",
+       "ريادة الأعمال"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "imitation",
+       "التقليد"
+      ],
+      [
+       "stagnation",
+       "الركود"
+      ]
+     ],
+     "explain": "اللي بياخد مخاطرة ويطبّق أفكار جديدة في السوق هو ريادة الأعمال. الابتكار هو الفكرة نفسها، والريادة هي تنفيذها مع المخاطرة."
     },
     {
      "n": "19",
@@ -218,7 +492,22 @@ window.APP_DATA = {
       "To assess target market attractiveness",
       "To develop organizational resources"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "concept test",
+       "اختبار الفكرة"
+      ],
+      [
+       "feedback",
+       "تقييم / رأي"
+      ],
+      [
+       "business idea",
+       "فكرة المشروع"
+      ]
+     ],
+     "explain": "اختبار الفكرة (Concept Test) بياخد رأي عملاء محتملين في الفكرة قبل ما تستثمر فيها، عشان تعرف لو هي مفهومة ومرغوبة."
     },
     {
      "n": "20",
@@ -229,7 +518,26 @@ window.APP_DATA = {
       "Quantitative Research",
       "Competitive Analysis"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "primary research",
+       "البحث الأولي"
+      ],
+      [
+       "customer surveys",
+       "استبيانات العملاء"
+      ],
+      [
+       "focus groups",
+       "مجموعات نقاش"
+      ],
+      [
+       "secondary research",
+       "البحث الثانوي"
+      ]
+     ],
+     "explain": "البحث الأولي انت اللي بتجمّع بياناته بنفسك من الناس (استبيان، مقابلة، مجموعة نقاش). الثانوي بيانات موجودة أصلاً زي التعداد والإحصائيات."
     },
     {
      "n": "21",
@@ -240,7 +548,18 @@ window.APP_DATA = {
       "1:75.",
       "1:100."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "success ratio",
+       "نسبة النجاح"
+      ],
+      [
+       "commercially viable",
+       "قابل للنجاح تجاريًا"
+      ]
+     ],
+     "explain": "الإحصائية المذكورة في المحاضرة: فكرة من كل 50 فكرة هي اللي بتوصل لنجاح تجاري (1:50). الرقم ده بيوضّح ليه تحليل الجدوى مهم."
     },
     {
      "n": "22",
@@ -251,7 +570,22 @@ window.APP_DATA = {
       "Buying intention surveys",
       "Concept testing"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "secondary research",
+       "بحث ثانوي"
+      ],
+      [
+       "census data",
+       "بيانات التعداد"
+      ],
+      [
+       "buying intention",
+       "نية الشراء"
+      ]
+     ],
+     "explain": "بيانات التعداد (Census) بحث ثانوي لأنها متجمّعة وجاهزة من جهة تانية. الاستبيانات ومجموعات النقاش بحث أولي."
     },
     {
      "n": "23",
@@ -262,7 +596,22 @@ window.APP_DATA = {
       "To determine product pricing",
       "To identify management gaps"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "industry/target market feasibility",
+       "جدوى الصناعة والسوق المستهدف"
+      ],
+      [
+       "market size",
+       "حجم السوق"
+      ],
+      [
+       "competitors",
+       "المنافسين"
+      ]
+     ],
+     "explain": "جدوى الصناعة والسوق بتقيس حجم السوق وجاذبيته ومين المنافسين فيه. المالية وحدة تانية، والتسعير نتيجة مش هدف."
     },
     {
      "n": "24",
@@ -274,7 +623,22 @@ window.APP_DATA = {
       "Proactiveness"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "characteristic",
+       "صفة"
+      ],
+      [
+       "preference for stability",
+       "تفضيل الاستقرار"
+      ],
+      [
+       "proactiveness",
+       "المبادرة"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادي بيحب المخاطرة والابتكار والمبادرة. تفضيل الاستقرار صفة عكسية، لأنه بيمنعك تبدأ حاجة جديدة."
     },
     {
      "n": "25",
@@ -285,7 +649,26 @@ window.APP_DATA = {
       "To define risk management approaches",
       "To establish organizational structures"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "marketing plan",
+       "الخطة التسويقية"
+      ],
+      [
+       "pricing",
+       "التسعير"
+      ],
+      [
+       "distribution",
+       "التوزيع"
+      ],
+      [
+       "promotion",
+       "الترويج"
+      ]
+     ],
+     "explain": "الخطة التسويقية بتحدد التسعير والتوزيع والترويج (الـ4Ps). التوقعات المالية في الخطة المالية."
     },
     {
      "n": "26",
@@ -296,7 +679,22 @@ window.APP_DATA = {
       "Improving employee productivity",
       "Reducing operational costs"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurship",
+       "ريادة الأعمال"
+      ],
+      [
+       "new ventures",
+       "مشاريع جديدة"
+      ],
+      [
+       "productivity",
+       "الإنتاجية"
+      ]
+     ],
+     "explain": "جوهر ريادة الأعمال إنشاء مشاريع جديدة. إدارة مشروع قائم أو تحسين إنتاجية موظفين دي إدارة تشغيل مش ريادة."
     },
     {
      "n": "27",
@@ -307,7 +705,22 @@ window.APP_DATA = {
       "Lawyers and consultants exclusively",
       "Investors and stakeholders"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "business plan",
+       "خطة العمل"
+      ],
+      [
+       "consultation",
+       "استشارة"
+      ],
+      [
+       "stakeholders",
+       "أصحاب المصلحة"
+      ]
+     ],
+     "explain": "الريادي هو اللي بيكتب الخطة، وممكن يستشير محاسب أو مستشار في أجزاء معينة. مينفعش حد تاني يكتبها بداله لأنها فكرته هو."
     },
     {
      "n": "28",
@@ -318,7 +731,22 @@ window.APP_DATA = {
       "Business planning",
       "Market analysis"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "opportunity recognition",
+       "تعرّف الفرصة"
+      ],
+      [
+       "resource acquisition",
+       "الحصول على الموارد"
+      ],
+      [
+       "entrepreneurial process",
+       "العملية الريادية"
+      ]
+     ],
+     "explain": "أول خطوة في العملية الريادية هي إنك تشوف فرصة (Opportunity Recognition)، وبعدها تجيب الموارد وتخطط وتنفّذ."
     },
     {
      "n": "29",
@@ -329,7 +757,22 @@ window.APP_DATA = {
       "Market demand",
       "Startup costs"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "organizational feasibility",
+       "الجدوى التنظيمية"
+      ],
+      [
+       "management expertise",
+       "خبرة الإدارة"
+      ],
+      [
+       "resources",
+       "الموارد"
+      ]
+     ],
+     "explain": "الجدوى التنظيمية بتسأل: عندك الفريق والخبرة والموارد الإدارية اللي تنفّذ بيها الفكرة؟ العملاء والتكاليف أسئلة تانية."
     },
     {
      "n": "30",
@@ -340,7 +783,22 @@ window.APP_DATA = {
       "Industry.",
       "Product."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "component",
+       "مكوّن"
+      ],
+      [
+       "feasibility analysis",
+       "تحليل الجدوى"
+      ],
+      [
+       "product feasibility",
+       "جدوى المنتج"
+      ]
+     ],
+     "explain": "ترتيب مكوّنات الجدوى في المحاضرة: المنتج/الخدمة الأول، وبعده الصناعة/السوق، وبعده التنظيمي، وأخيرًا المالي."
     },
     {
      "n": "31",
@@ -352,7 +810,22 @@ window.APP_DATA = {
       "Proximity to suppliers"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "non-financial resources",
+       "موارد غير مالية"
+      ],
+      [
+       "labor pool",
+       "قوة العمل المتاحة"
+      ],
+      [
+       "total cash needed",
+       "إجمالي النقد المطلوب"
+      ]
+     ],
+     "explain": "السؤال بالنفي: دعم حكومي وعمالة جيدة وقرب الموردين كلهم موارد غير مالية. «إجمالي النقد المطلوب» مورد مالي."
     },
     {
      "n": "32",
@@ -363,7 +836,22 @@ window.APP_DATA = {
       "Minimal growth rate",
       "High upfront costs"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "recurring revenue",
+       "إيراد متكرر"
+      ],
+      [
+       "upfront costs",
+       "تكاليف مبدئية"
+      ],
+      [
+       "growth rate",
+       "معدل النمو"
+      ]
+     ],
+     "explain": "الفرص الواعدة فيها إيراد متكرر (العميل بيرجع يدفع)، وده بيدي استقرار. التكاليف المبدئية العالية والنمو الضعيف علامات سلبية."
     },
     {
      "n": "33",
@@ -374,7 +862,18 @@ window.APP_DATA = {
       "Assessing competitor strength",
       "Improving organizational structure"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "buying intentions survey",
+       "استبيان نوايا الشراء"
+      ],
+      [
+       "customer demand",
+       "طلب العملاء"
+      ]
+     ],
+     "explain": "الاستبيان بيسأل الناس: هتشتري ولا لأ؟ فبيقولك تقدير الطلب قبل ما تنتج. التكاليف وهيكل المنظمة حاجات تانية."
     },
     {
      "n": "34",
@@ -385,7 +884,22 @@ window.APP_DATA = {
       "Avoiding risks and focusing on stable markets",
       "Relying solely on market research for decision making"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "effectuation",
+       "المنهج الاستثماري / الابتكاري"
+      ],
+      [
+       "means",
+       "الوسائل المتاحة"
+      ],
+      [
+       "emergent goals",
+       "أهداف بتظهر مع الوقت"
+      ]
+     ],
+     "explain": "Effectuation معناه: ابدأ باللي في إيدك (وسائل) وسيب الأهداف تتشكّل مع الطريق. العكس هو التخطيط الكلاسيكي: هدف واضح وبعدين وسائل."
     },
     {
      "n": "35",
@@ -396,7 +910,22 @@ window.APP_DATA = {
       "Management roles",
       "Marketing research evidence"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial plan",
+       "الخطة المالية"
+      ],
+      [
+       "cash flow",
+       "التدفق النقدي"
+      ],
+      [
+       "capital",
+       "رأس المال"
+      ]
+     ],
+     "explain": "الخطة المالية فيها أرقام: تدفق نقدي ومصادر تمويل ومصروفات. طلب السوق وأدوار الإدارة مش أرقام مالية."
     },
     {
      "n": "36",
@@ -407,7 +936,22 @@ window.APP_DATA = {
       "Flourishing innovation",
       "Reduced societal problems"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "economic growth",
+       "النمو الاقتصادي"
+      ],
+      [
+       "job opportunities",
+       "فرص عمل"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ]
+     ],
+     "explain": "غياب ريادة الأعمال بيبطّأ النمو الاقتصادي ويقلّل فرص العمل والابتكار، وده بيزوّد المشاكل الاجتماعية مش بيقلّلها."
     },
     {
      "n": "37",
@@ -418,7 +962,22 @@ window.APP_DATA = {
       "To complete it during product launch",
       "To delay it until customer surveys are done"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "timing",
+       "التوقيت"
+      ],
+      [
+       "resource investment",
+       "استثمار الموارد"
+      ],
+      [
+       "feasibility analysis",
+       "تحليل الجدوى"
+      ]
+     ],
+     "explain": "أهمية التوقيت إنك تعمل الجدوى قبل ما تصرف موارد كبيرة. بعد ما تصرف، التحليل بيبقى تشجيع لنفسك مش قرار."
     },
     {
      "n": "38",
@@ -430,7 +989,22 @@ window.APP_DATA = {
       "Using local data"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "demand analysis",
+       "تحليل الطلب"
+      ],
+      [
+       "focus groups",
+       "مجموعات نقاش"
+      ],
+      [
+       "resource sufficiency",
+       "كفاية الموارد"
+      ]
+     ],
+     "explain": "السؤال بالنفي: تحليل الطلب بيتعمل باستبيانات ومجموعات نقاش وبيانات محلية. «كفاية الموارد» سؤال تنظيمي مش سؤال طلب."
     },
     {
      "n": "39",
@@ -441,7 +1015,18 @@ window.APP_DATA = {
       "Ample of funds.",
       "Total start-up cash."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "total start-up cash",
+       "إجمالي النقد المطلوب للبدء"
+      ],
+      [
+       "first sale",
+       "أول عملية بيع"
+      ]
+     ],
+     "explain": "التعريف المذكور: إجمالي النقد المطلوب لتجهيز المشروع لحد أول عملية بيع = Total Start-up Cash. وده أول بند بيتحسب في الجدوى المالية."
     },
     {
      "n": "40",
@@ -452,7 +1037,18 @@ window.APP_DATA = {
       "c) Market size",
       "d) Revenue growth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "startup cash",
+       "النقد المطلوب للبدء"
+      ],
+      [
+       "financial feasibility",
+       "الجدوى المالية"
+      ]
+     ],
+     "explain": "أول سؤال في الجدوى المالية: محتاج كام كاش عشان تبدأ؟ وبعده بتشوف هترجع الفلوس امتى. حجم السوق مش سؤال مالي."
     },
     {
      "n": "41",
@@ -464,7 +1060,22 @@ window.APP_DATA = {
       "Observation"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "primary research",
+       "البحث الأولي"
+      ],
+      [
+       "trade association data",
+       "بيانات اتحادات التجارة"
+      ],
+      [
+       "observation",
+       "الملاحظة"
+      ]
+     ],
+     "explain": "السؤال بالنفي: بيانات اتحادات التجارة متجمّعة وجاهزة = بحث ثانوي. الاستبيان ومجموعة النقاش والملاحظة بحث أولي."
     },
     {
      "n": "42",
@@ -475,7 +1086,18 @@ window.APP_DATA = {
       "Industry Feasibility",
       "Financial Feasibility"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "organizational feasibility",
+       "الجدوى التنظيمية"
+      ],
+      [
+       "management expertise",
+       "خبرة الإدارة"
+      ]
+     ],
+     "explain": "اللي بيقيّم خبرة الإدارة وقدرة الفريق هو الجدوى التنظيمية. جدوى المنتج للمنتج، والمالية للأرقام."
     },
     {
      "n": "43",
@@ -487,7 +1109,22 @@ window.APP_DATA = {
       "Competitive rivalry"
      ],
      "a": 1,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "industry attractiveness",
+       "جاذبية الصناعة"
+      ],
+      [
+       "competitive rivalry",
+       "المنافسة"
+      ],
+      [
+       "labor availability",
+       "توفر العمالة"
+      ]
+     ],
+     "explain": "السؤال بالنفي: جاذبية الصناعة بتتقاس بالطلب والنمو وشدة المنافسة. توفر العمالة عامل تنظيمي/محلي مش عامل جاذبية صناعة."
     },
     {
      "n": "44",
@@ -498,7 +1135,18 @@ window.APP_DATA = {
       "Identifying future expansion opportunities",
       "Creating advertising ideas"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "competitive analysis",
+       "تحليل المنافسين"
+      ],
+      [
+       "strengths and weaknesses",
+       "نقاط القوة والضعف"
+      ]
+     ],
+     "explain": "تحليل المنافسين بيقارن قوتك وضعفك بيهم: مين أقوى في إيه. البيانات السكانية جزء من تحليل السوق مش المنافسين."
     },
     {
      "n": "45",
@@ -509,7 +1157,22 @@ window.APP_DATA = {
       "Decreasing product quality",
       "Relying on personal intuition"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "manage risk",
+       "إدارة المخاطرة"
+      ],
+      [
+       "adaptation",
+       "التكيّف"
+      ],
+      [
+       "market trends",
+       "اتجاهات السوق"
+      ]
+     ],
+     "explain": "المخاطرة بتتدار بالتخطيط والتكيّف مع التغيير ومتابعة السوق. تجاهل الاتجاهات أو الاعتماد على الإحساس بيزوّد المخاطرة."
     },
     {
      "n": "46",
@@ -520,7 +1183,22 @@ window.APP_DATA = {
       "To outline the sales strategies",
       "To track financial growth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "contingency planning",
+       "خطة الطوارئ"
+      ],
+      [
+       "sudden changes",
+       "تغييرات مفاجئة"
+      ],
+      [
+       "disasters",
+       "كوارث"
+      ]
+     ],
+     "explain": "خطة الطوارئ بتجهّزك لسيناريو حصل فجأة (مورد وقف، جهاز عطل). مش خطة بيع ولا متابعة أرباح."
     },
     {
      "n": "47",
@@ -531,7 +1209,22 @@ window.APP_DATA = {
       "Copying another business idea",
       "Expanding into a new location"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "new idea",
+       "فكرة جديدة"
+      ],
+      [
+       "market",
+       "السوق"
+      ]
+     ],
+     "explain": "الابتكار إنك تجيب فكرة أو منتج جديد للسوق. التكرار والتقليد عكس الابتكار، والتوسّع لمكان جديد لوحده مش ابتكار."
     },
     {
      "n": "48",
@@ -542,7 +1235,22 @@ window.APP_DATA = {
       "The budget for capital expenditures",
       "The organization's legal structure"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "operations plan",
+       "خطة العمليات"
+      ],
+      [
+       "production",
+       "الإنتاج"
+      ],
+      [
+       "customer",
+       "العميل"
+      ]
+     ],
+     "explain": "خطة العمليات بتوصف رحلة المنتج من الإنتاج لحد العميل: الخطوات والموارد والتوقيت."
     },
     {
      "n": "49",
@@ -553,7 +1261,22 @@ window.APP_DATA = {
       "To calculate taxes",
       "To purchase stock for the business"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market research",
+       "بحث السوق"
+      ],
+      [
+       "competitors",
+       "المنافسين"
+      ],
+      [
+       "customer needs",
+       "احتياجات العملاء"
+      ]
+     ],
+     "explain": "بحث السوق بيوريك مين المنافسين وإيه اللي العملاء محتاجينه فعلاً، فتبني عليه قراراتك بدل التخمين."
     },
     {
      "n": "50",
@@ -564,7 +1287,22 @@ window.APP_DATA = {
       "To finalize product development",
       "To create financial projections"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "gumshoe research",
+       "بحث ميداني"
+      ],
+      [
+       "potential customers",
+       "عملاء محتملين"
+      ],
+      [
+       "insights",
+       "رؤى / معلومات مفيدة"
+      ]
+     ],
+     "explain": "Gumshoe research معناه بحث ميداني: تنزل تسأل ناس حقيقية وتشوف بعينك. هدفه تجيب معلومات من العملاء المحتملين مش توقع أرقام."
     }
    ]
   },
@@ -583,7 +1321,22 @@ window.APP_DATA = {
       "Competitive rivalry.",
       "Threat of substitution."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "industry attractiveness",
+       "جاذبية الصناعة"
+      ],
+      [
+       "competitive rivalry",
+       "المنافسة بين الشركات"
+      ],
+      [
+       "quality differences",
+       "اختلاف الجودة"
+      ]
+     ],
+     "explain": "لما فيه فرق واضح في الجودة بين الشركات، المنافسة بينهم بتزيد. قوة الموردين والمشترين عوامل تانية في نموذج القوى الخمس."
     },
     {
      "n": "52",
@@ -594,7 +1347,18 @@ window.APP_DATA = {
       "Industry trends",
       "Customer satisfaction"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "resource sufficiency",
+       "كفاية الموارد"
+      ],
+      [
+       "non-financial resources",
+       "موارد غير مالية"
+      ]
+     ],
+     "explain": "كفاية الموارد بتقيس هل عندك الموارد غير المالية الكفاية (عمالة، دعم، موردين قريبين). الربحية سؤال مالي."
     },
     {
      "n": "53",
@@ -605,7 +1369,22 @@ window.APP_DATA = {
       "Resource sufficiency",
       "Competitive analysis"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial factor",
+       "عامل مالي"
+      ],
+      [
+       "recurring revenue",
+       "إيراد متكرر"
+      ],
+      [
+       "demographic data",
+       "بيانات سكانية"
+      ]
+     ],
+     "explain": "الإيراد المتكرر عامل مالي لأنه فلوس بتدخل بشكل منتظم. البيانات السكانية وكفاية الموارد وتحليل المنافسين مش أرقام مالية."
     },
     {
      "n": "54",
@@ -616,7 +1395,22 @@ window.APP_DATA = {
       "Comparing similar businesses",
       "Administering surveys"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "financial performance",
+       "الأداء المالي"
+      ],
+      [
+       "similar businesses",
+       "مشاريع مشابهة"
+      ],
+      [
+       "benchmark",
+       "مقارنة مرجعية"
+      ]
+     ],
+     "explain": "أسهل تقدير للأداء المالي إنك تقارن مشاريع شبه فكرتك في نفس السوق. الاستبيانات ومجموعات النقاش بتقيس رأي العملاء مش أرقام مالية."
     },
     {
      "n": "55",
@@ -627,7 +1421,22 @@ window.APP_DATA = {
       "Market size and competitor presence",
       "Financial planning"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "target market attractiveness",
+       "جاذبية السوق المستهدف"
+      ],
+      [
+       "market size",
+       "حجم السوق"
+      ],
+      [
+       "competitor presence",
+       "وجود المنافسين"
+      ]
+     ],
+     "explain": "جاذبية السوق المستهدف = حجم السوق + مين المنافسين فيه. مش خطة مالية ولا موارد."
     },
     {
      "n": "56",
@@ -638,7 +1447,18 @@ window.APP_DATA = {
       "The ability to maintain a fixed mindset",
       "The ability to avoid taking risks"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cognitive adaptability",
+       "المرونة الذهنية"
+      ],
+      [
+       "changing environments",
+       "بيئة متغيرة"
+      ]
+     ],
+     "explain": "المرونة الذهنية إنك تغيّر طريقة تفكيرك مع تغيّر السوق. عكسها العقل الثابت (fixed mindset) اللي بيمنعك تتعلم من الجديد."
     },
     {
      "n": "57",
@@ -649,7 +1469,22 @@ window.APP_DATA = {
       "They ensure day-to-day management clarity",
       "They eliminate the need for market research"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "investors",
+       "المستثمرين"
+      ],
+      [
+       "viability",
+       "قابلية الاستمرار"
+      ],
+      [
+       "growth potential",
+       "إمكانية النمو"
+      ]
+     ],
+     "explain": "المستثمر بيقرأ الخطة عشان يتأكد إن المشروع حيّ وفيه فرصة نمو، قبل ما يحط فلوسه."
     },
     {
      "n": "58",
@@ -660,7 +1495,22 @@ window.APP_DATA = {
       "Coverage of investor.",
       "Future expansion."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "objective",
+       "هدف"
+      ],
+      [
+       "investor coverage",
+       "تغطية احتياجات المستثمر"
+      ],
+      [
+       "financial plan",
+       "الخطة المالية"
+      ]
+     ],
+     "explain": "من أهداف الخطة المالية إنها تغطي احتياجات المستثمر بالمعلومات والأرقام اللي يطلبها. الأصول والكاش بنود جوه الخطة مش أهداف."
     },
     {
      "n": "59",
@@ -671,7 +1521,18 @@ window.APP_DATA = {
       "It helps in setting business goals",
       "It creates detailed financial plans"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "brainstorming",
+       "العصف الذهني"
+      ],
+      [
+       "without judgment",
+       "من غير حكم أو نقد"
+      ]
+     ],
+     "explain": "العصف الذهني بيعتمد على توليد أكبر عدد أفكار من غير نقد، وبعدين تفلتر. النقد في الأول بيقتل الأفكار."
     },
     {
      "n": "60",
@@ -682,7 +1543,22 @@ window.APP_DATA = {
       "Providing the same service as everyone else",
       "Selling at higher prices"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "competitive advantage",
+       "الميزة التنافسية"
+      ],
+      [
+       "unique features",
+       "ميزات فريدة"
+      ],
+      [
+       "value",
+       "القيمة"
+      ]
+     ],
+     "explain": "الميزة التنافسية إنك تقدّم قيمة أحسن أو حاجة مختلفة عن المنافسين. مش مجرد أسعار أعلى ولا نفس الخدمة زي الكل."
     },
     {
      "n": "61",
@@ -693,7 +1569,18 @@ window.APP_DATA = {
       "Tentative.",
       "Low risk."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "tentative",
+       "مبدئي / قابل للتعديل"
+      ],
+      [
+       "financial plan",
+       "الخطة المالية"
+      ]
+     ],
+     "explain": "من صفات الخطة المالية إنها «مبدئية» يعني قابلة للتعديل مع تغيّر الأرقام، مش جامدة. الاختيارات التانية مش صفات مذكورة."
     },
     {
      "n": "62",
@@ -704,7 +1591,22 @@ window.APP_DATA = {
       "Buying intentions survey",
       "Market demand"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "organizational feasibility",
+       "الجدوى التنظيمية"
+      ],
+      [
+       "management passion",
+       "شغف الإدارة"
+      ],
+      [
+       "expertise",
+       "الخبرة"
+      ]
+     ],
+     "explain": "الجدوى التنظيمية بتقيس شغف الإدارة وخبرتها. الجاذبية المالية وطلب السوق ليهم مكوّنات تانية."
     },
     {
      "n": "63",
@@ -715,7 +1617,18 @@ window.APP_DATA = {
       "Increasing product variety",
       "Simplifying product development"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "feasibility analysis",
+       "تحليل الجدوى"
+      ],
+      [
+       "resource wastage",
+       "إهدار الموارد"
+      ]
+     ],
+     "explain": "أكبر فايدة للجدوى إنها تمنعك تصرف فلوس ووقت على فكرة مش ماشية. مش بتقلّل المنافسة ولا بتزوّد تنوّع المنتجات."
     },
     {
      "n": "64",
@@ -727,7 +1640,22 @@ window.APP_DATA = {
       "Organizational chart"
      ],
      "a": 3,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "market analysis",
+       "تحليل السوق"
+      ],
+      [
+       "organizational chart",
+       "الهيكل التنظيمي"
+      ],
+      [
+       "market goals",
+       "أهداف السوق"
+      ]
+     ],
+     "explain": "السؤال بالنفي: قسم تحليل السوق فيه الاستراتيجيات والإعلان وأهداف السوق. الهيكل التنظيمي مكانه قسم الإدارة/التنظيم."
     },
     {
      "n": "65",
@@ -738,7 +1666,18 @@ window.APP_DATA = {
       "It reduces market size",
       "It guarantees sales growth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "product desirability",
+       "مدى رغبة العملاء في المنتج"
+      ],
+      [
+       "customer needs",
+       "احتياجات العملاء"
+      ]
+     ],
+     "explain": "المنتج المرغوب هو اللي بيحل مشكلة حقيقية للعميل. مش معناه إنه يضمن المبيعات، بس هو الأساس."
     },
     {
      "n": "66",
@@ -749,7 +1688,18 @@ window.APP_DATA = {
       "Financial feasibility",
       "Management expertise"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "Porter Five Forces",
+       "قوى بورتر الخمسة"
+      ],
+      [
+       "industry attractiveness",
+       "جاذبية الصناعة"
+      ]
+     ],
+     "explain": "نموذج بورتر الخمسة بيحلّل جاذبية الصناعة (الموردين، المشترين، المنافسين، البدائل، الداخلين الجدد). مش تكاليف ولا جدوى مالية."
     },
     {
      "n": "67",
@@ -760,7 +1710,18 @@ window.APP_DATA = {
       "Organizational feasibility",
       "Product demand"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "final component",
+       "المكوّن الأخير"
+      ],
+      [
+       "financial feasibility",
+       "الجدوى المالية"
+      ]
+     ],
+     "explain": "الجدوى المالية هي آخر مكوّن في الترتيب، لأنها بتتحسب بعد ما تعرف المنتج والسوق والتنظيم."
     },
     {
      "n": "68",
@@ -771,7 +1732,18 @@ window.APP_DATA = {
       "Preferring routine tasks",
       "Focusing on short-term gains"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial mind-set",
+       "العقلية الريادية"
+      ],
+      [
+       "seeking opportunities",
+       "البحث عن الفرص"
+      ]
+     ],
+     "explain": "أساس العقلية الريادية إنك تدوّر على فرص. تجنّب المنافسة والروتين والتفكير قصير المدى صفات عكسية."
     },
     {
      "n": "69",
@@ -782,7 +1754,22 @@ window.APP_DATA = {
       "Competitive weaknesses analysis",
       "Customer service strategies"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "growth strategy",
+       "استراتيجية النمو"
+      ],
+      [
+       "market penetration",
+       "اختراق السوق"
+      ],
+      [
+       "new product offerings",
+       "منتجات جديدة"
+      ]
+     ],
+     "explain": "استراتيجية النمو بتتكلم عن منتجات جديدة ودخول أسواق جديدة (اختراق السوق). السجلات القانونية وخدمة العملاء حاجات تانية."
     },
     {
      "n": "70",
@@ -793,7 +1780,22 @@ window.APP_DATA = {
       "Allows growth with minimal investment",
       "Limited market impact"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "electronic entrepreneurship",
+       "ريادة الأعمال الإلكترونية"
+      ],
+      [
+       "minimal investment",
+       "استثمار بسيط"
+      ],
+      [
+       "capital",
+       "رأس مال"
+      ]
+     ],
+     "explain": "الريادة الإلكترونية بتسمح بالنمو باستثمار صغير لأن التكلفة الأساسية موقع/حساب مش محل وإيجار ومخزون."
     },
     {
      "n": "71",
@@ -804,7 +1806,22 @@ window.APP_DATA = {
       "Bank statement.",
       "Balance sheet."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "balance sheet",
+       "الميزانية العمومية"
+      ],
+      [
+       "liquid cash",
+       "النقد السائل"
+      ],
+      [
+       "financial plan",
+       "الخطة المالية"
+      ]
+     ],
+     "explain": "أول عناصر الخطة المالية هي الميزانية العمومية (Balance Sheet) لأنها بتوضّح الأصول والالتزامات وحقوق الملكية."
     },
     {
      "n": "72",
@@ -815,7 +1832,18 @@ window.APP_DATA = {
       "Capital expenditure",
       "Comprehensive expenses"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "CapEx",
+       "النفقات الرأسمالية"
+      ],
+      [
+       "capital expenditure",
+       "نفقات رأس المال"
+      ]
+     ],
+     "explain": "CapEx اختصار Capital Expenditure = فلوس بتتصرف على أصول طويلة الأجل (معدات، أجهزة، مبنى) مش مصروفات تشغيل."
     },
     {
      "n": "73",
@@ -826,7 +1854,18 @@ window.APP_DATA = {
       "Enhances community trust",
       "Restricts growth"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "social responsibility",
+       "المسؤولية الاجتماعية"
+      ],
+      [
+       "community trust",
+       "ثقة المجتمع"
+      ]
+     ],
+     "explain": "المسؤولية الاجتماعية بتبني ثقة المجتمع في المشروع، وده بيدعمه على المدى الطويل. مش عن الربح بس."
     },
     {
      "n": "74",
@@ -837,7 +1876,18 @@ window.APP_DATA = {
       "Securing funding from investors",
       "Writing the executive summary"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "feasibility study",
+       "دراسة الجدوى"
+      ],
+      [
+       "business plan",
+       "خطة العمل"
+      ]
+     ],
+     "explain": "قبل ما تكتب الخطة، بتعمل دراسة جدوى تتأكد إن الفكرة تستاهل. الخطة بتتكتب بعد ما الجدوى تقول «الفكرة ماشية»."
     },
     {
      "n": "75",
@@ -848,7 +1898,22 @@ window.APP_DATA = {
       "Acting as a catalyst to allow organizations being competitive",
       "Imitation of previously applied ideas"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "imitation",
+       "التقليد"
+      ],
+      [
+       "catalyst",
+       "محفّز"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الابتكار بيحسّن منتجات وبيحدد فرص تطوير وبيخلّي المنظمة منافسة. تقليد أفكار معمولة قبل كده هو عكس الابتكار."
     },
     {
      "n": "76",
@@ -859,7 +1924,18 @@ window.APP_DATA = {
       "Summarize market analysis",
       "Outline contingency planning steps"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "appendix",
+       "الملحق"
+      ],
+      [
+       "supporting documents",
+       "مستندات مساندة"
+      ]
+     ],
+     "explain": "الملحق بيشيل المستندات الداعمة (عقود، شهادات، جداول تفصيلية) اللي مش مكانها جوه الأقسام."
     },
     {
      "n": "77",
@@ -870,7 +1946,22 @@ window.APP_DATA = {
       "Low levels of responsibility",
       "Fixed working hours"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "disadvantage",
+       "عيب"
+      ],
+      [
+       "financial risk",
+       "مخاطرة مالية"
+      ],
+      [
+       "job security",
+       "أمان وظيفي"
+      ]
+     ],
+     "explain": "أكبر عيب في ريادة الأعمال المخاطرة المالية: مفيش راتب مضمون ولا أمان وظيفي زي الوظيفة."
     },
     {
      "n": "78",
@@ -882,7 +1973,22 @@ window.APP_DATA = {
       "Investor coverage"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "objective",
+       "هدف"
+      ],
+      [
+       "ample funds",
+       "وفرة التمويل"
+      ],
+      [
+       "adjustable plans",
+       "خطط قابلة للتعديل"
+      ]
+     ],
+     "explain": "السؤال بالنفي: أهداف الخطة المالية إنها تضمن تمويل كافي وتكون قابلة للتعديل وتغطي المستثمر. «التعقيد العالي» مش هدف، ده عيب."
     },
     {
      "n": "79",
@@ -893,7 +1999,22 @@ window.APP_DATA = {
       "Customer feedback",
       "External funding"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "balance sheet",
+       "الميزانية العمومية"
+      ],
+      [
+       "cash flow",
+       "التدفق النقدي"
+      ],
+      [
+       "financial statements",
+       "القوائم المالية"
+      ]
+     ],
+     "explain": "عناصر الخطة المالية الأساسية: الميزانية والتدفق النقدي والقوائم المالية. الاستراتيجيات التسويقية قسم تاني."
     },
     {
      "n": "80",
@@ -904,7 +2025,22 @@ window.APP_DATA = {
       "Analyzing past performance",
       "Calculating net worth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "pro forma budget",
+       "ميزانية تقديرية"
+      ],
+      [
+       "projecting",
+       "توقّع"
+      ],
+      [
+       "income and expenses",
+       "الإيرادات والمصروفات"
+      ]
+     ],
+     "explain": "الميزانية التقديرية (Pro Forma) بتتوقع دخل ومصروفات المستقبل، مش بتراجع الماضي."
     },
     {
      "n": "81",
@@ -916,7 +2052,22 @@ window.APP_DATA = {
       "Expert forecasts"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "forecasting",
+       "التنبؤ"
+      ],
+      [
+       "statistical models",
+       "نماذج إحصائية"
+      ],
+      [
+       "expert forecasts",
+       "توقعات الخبراء"
+      ]
+     ],
+     "explain": "السؤال بالنفي: طرق التنبؤ المذكورة إحصائية وتعلّم آلي وتوقعات خبراء. «القرار بالإحساس» مش طريقة تنبؤ معتمدة."
     },
     {
      "n": "82",
@@ -928,7 +2079,22 @@ window.APP_DATA = {
       "Shareholder equity"
      ],
      "a": 1,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "balance sheet",
+       "الميزانية العمومية"
+      ],
+      [
+       "liabilities",
+       "الالتزامات"
+      ],
+      [
+       "shareholder equity",
+       "حقوق المساهمين"
+      ]
+     ],
+     "explain": "الميزانية فيها أصول والتزامات وحقوق ملكية. «الكاش» جزء من الأصول، مش مكوّن مستقل من مكوّنات الميزانية."
     },
     {
      "n": "83",
@@ -939,7 +2105,18 @@ window.APP_DATA = {
       "To avoid competition",
       "To outsource funds"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial plan",
+       "الخطة المالية"
+      ],
+      [
+       "financial stability",
+       "الاستقرار المالي"
+      ]
+     ],
+     "explain": "هدف الخطة المالية إنها تضمن استقرار مالي في المستقبل. تحليل الماضي وظيفة التقارير المحاسبية مش الخطة."
     },
     {
      "n": "84",
@@ -950,7 +2127,22 @@ window.APP_DATA = {
       "Overuse of financial projections",
       "Too many investors involved"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "business plan",
+       "خطة العمل"
+      ],
+      [
+       "commitment",
+       "الالتزام"
+      ],
+      [
+       "experience",
+       "الخبرة"
+      ]
+     ],
+     "explain": "أكتر سبب لفشل الخطط: صاحبها مش ملتزم بيها أو مش عنده خبرة كافية. المشكلة مش زيادة الأرقام."
     },
     {
      "n": "85",
@@ -961,7 +2153,22 @@ window.APP_DATA = {
       "To address financial challenges and ensure long-term success",
       "To simplify accounting"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "financial planning",
+       "التخطيط المالي"
+      ],
+      [
+       "long-term success",
+       "النجاح على المدى الطويل"
+      ],
+      [
+       "financial challenges",
+       "تحديات مالية"
+      ]
+     ],
+     "explain": "التخطيط المالي بيواجه التحديات المالية بدري ويضمن استمرار المشروع، مش مجرد تبسيط محاسبة."
     },
     {
      "n": "86",
@@ -972,7 +2179,18 @@ window.APP_DATA = {
       "Flexibility",
       "Fixed and rigid structure"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "flexibility",
+       "المرونة"
+      ],
+      [
+       "rigid",
+       "جامد / غير قابل للتغيير"
+      ]
+     ],
+     "explain": "الخطة المالية الكويسة مرنة تتعدّل مع تغيّر الأرقام. التعقيد والاعتماد الكامل على تمويل خارجي عيوب."
     },
     {
      "n": "87",
@@ -983,7 +2201,22 @@ window.APP_DATA = {
       "It includes net income, depreciation, and changes in working capital.",
       "It measures future projections only."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "cash flow",
+       "التدفق النقدي"
+      ],
+      [
+       "depreciation",
+       "الإهلاك"
+      ],
+      [
+       "working capital",
+       "رأس المال العامل"
+      ]
+     ],
+     "explain": "التدفق النقدي = صافي الدخل + الإهلاك + التغير في رأس المال العامل. مش الفرق بين الأصول والالتزامات (ده صافي القيمة)."
     },
     {
      "n": "88",
@@ -994,7 +2227,22 @@ window.APP_DATA = {
       "Revenue minus expenses",
       "Cash flow"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "net worth",
+       "صافي القيمة"
+      ],
+      [
+       "assets",
+       "الأصول"
+      ],
+      [
+       "liabilities",
+       "الالتزامات"
+      ]
+     ],
+     "explain": "صافي القيمة = الأصول ناقص الالتزامات. لو الالتزامات أكبر، صافي القيمة بيبقى سالب."
     },
     {
      "n": "89",
@@ -1005,7 +2253,18 @@ window.APP_DATA = {
       "Financial statements and revenue",
       "Forecasting models"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "balance sheet",
+       "الميزانية العمومية"
+      ],
+      [
+       "shareholder equity",
+       "حقوق المساهمين"
+      ]
+     ],
+     "explain": "الميزانية بتعرض الأصول والالتزامات وحقوق المساهمين في لحظة معينة. التدفق النقدي تقرير تاني."
     },
     {
      "n": "90",
@@ -1016,7 +2275,22 @@ window.APP_DATA = {
       "Hiring more bakers",
       "Finding suppliers for packaging materials"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market research",
+       "بحث السوق"
+      ],
+      [
+       "in demand",
+       "مطلوب"
+      ],
+      [
+       "local area",
+       "المنطقة المحلية"
+      ]
+     ],
+     "explain": "بحث السوق بيفيدك تعرف إيه المنتجات المطلوبة في المنطقة قبل ما تفتح. لون الشعار وتوظيف خبازين قرارات تانية."
     },
     {
      "n": "91",
@@ -1027,7 +2301,18 @@ window.APP_DATA = {
       "Unreasonable objectives",
       "Detailed contingency strategies"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "poorly prepared plan",
+       "خطة معدّة بشكل ضعيف"
+      ],
+      [
+       "unreasonable objectives",
+       "أهداف غير واقعية"
+      ]
+     ],
+     "explain": "الخطة الضعيفة فيها أهداف غير واقعية أو غير قابلة للقياس. الخطة القوية أهدافها محددة وقابلة للقياس."
     },
     {
      "n": "92",
@@ -1038,7 +2323,18 @@ window.APP_DATA = {
       "Open to all ideas",
       "Easy to start"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "industrial sector",
+       "القطاع الصناعي"
+      ],
+      [
+       "initial investment",
+       "الاستثمار المبدئي"
+      ]
+     ],
+     "explain": "القطاع الصناعي صعب على الريادي الجديد لأن الاستثمار المبدئي فيه عالي (معدات ومصنع) والرحلة أطول."
     },
     {
      "n": "93",
@@ -1049,7 +2345,18 @@ window.APP_DATA = {
       "Competing mobile phone brands",
       "Two fast-food chains"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "indirect competition",
+       "منافسة غير مباشرة"
+      ],
+      [
+       "substitute",
+       "بديل"
+      ]
+     ],
+     "explain": "المنافسة غير المباشرة لما منتجين مختلفين بيلبّوا نفس الحاجة (كتاب ومكتبة أفلام: الاتنين تسلية). محلين بيعملوا نفس الحاجة دي منافسة مباشرة."
     },
     {
      "n": "94",
@@ -1060,7 +2367,22 @@ window.APP_DATA = {
       "Ensures sustainability and growth",
       "Reduces customer satisfaction"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "strategic planning",
+       "التخطيط الاستراتيجي"
+      ],
+      [
+       "sustainability",
+       "الاستدامة"
+      ],
+      [
+       "growth",
+       "النمو"
+      ]
+     ],
+     "explain": "التخطيط الاستراتيجي بيدّي المشروع اتجاه طويل المدى، فبيساعد على الاستمرار والنمو، مش بيحدّ الإبداع."
     },
     {
      "n": "95",
@@ -1071,7 +2393,22 @@ window.APP_DATA = {
       "Achieving the goals that the pioneering project seeks to",
       "All of the above"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "capitalize on",
+       "يستفيد من"
+      ],
+      [
+       "dynamic market",
+       "سوق متغيّر"
+      ],
+      [
+       "pioneering project",
+       "مشروع رائد"
+      ]
+     ],
+     "explain": "التعريفات التلاتة كلها بتوصف ريادة الأعمال من زوايا مختلفة، فالإجابة «كل ما سبق»."
     },
     {
      "n": "96",
@@ -1082,7 +2419,22 @@ window.APP_DATA = {
       "They transform great ideas into viable business",
       "They add creativity to the innovations they pursue."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "viable business",
+       "مشروع قابل للاستمرار"
+      ],
+      [
+       "traits",
+       "صفات"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادي مش محدود بنوع واحد من الابتكار، بيبتكر في المنتج والسوق والطريقة. باقي الاختيارات صح."
     },
     {
      "n": "97",
@@ -1094,7 +2446,18 @@ window.APP_DATA = {
       "D. Financial statement"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "financial plan",
+       "الخطة المالية"
+      ],
+      [
+       "marketing plan",
+       "الخطة التسويقية"
+      ]
+     ],
+     "explain": "السؤال بالنفي: عناصر الخطة المالية ميزانية وتدفق نقدي وقوائم مالية. الخطة التسويقية قسم مستقل."
     },
     {
      "n": "98",
@@ -1105,7 +2468,18 @@ window.APP_DATA = {
       "A list of assets and liabilities",
       "A document detailing net worth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial statement",
+       "القائمة المالية"
+      ],
+      [
+       "business activities",
+       "أنشطة المشروع"
+      ]
+     ],
+     "explain": "القائمة المالية سجل لنتائج أنشطة المشروع وأدائه المالي خلال فترة، مش توقعات مستقبلية."
     },
     {
      "n": "99",
@@ -1116,7 +2490,18 @@ window.APP_DATA = {
       "Community service",
       "Real estate"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "job creation",
+       "خلق فرص عمل"
+      ],
+      [
+       "community service",
+       "خدمة المجتمع"
+      ]
+     ],
+     "explain": "حسب المحاضرة، قطاع خدمة المجتمع هو الأعلى تأثيرًا في خلق فرص عمل، لأنه بيشغّل عدد كبير بأقل رأس مال."
     },
     {
      "n": "100",
@@ -1127,7 +2512,18 @@ window.APP_DATA = {
       "Flexible and adjustable",
       "Highly dependent on external factors"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "tentative",
+       "مبدئي / مرن"
+      ],
+      [
+       "adjustable",
+       "قابل للتعديل"
+      ]
+     ],
+     "explain": "«Tentative» في وصف الخطة المالية معناها مرنة وقابلة للتعديل، مش جامدة ولا معقدة."
     }
    ]
   },
@@ -1146,7 +2542,22 @@ window.APP_DATA = {
       "Net income is negative",
       "Cash flow is inadequate"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "negative net worth",
+       "صافي قيمة سالب"
+      ],
+      [
+       "liabilities",
+       "الالتزامات"
+      ],
+      [
+       "assets",
+       "الأصول"
+      ]
+     ],
+     "explain": "صافي القيمة = أصول ناقص التزامات. لو طلع سالب معناه الالتزامات أكبر من الأصول، يعني المشروع مديون أكتر من اللي بيملكه."
     },
     {
      "n": "102",
@@ -1157,7 +2568,22 @@ window.APP_DATA = {
       "Statistical models",
       "Financial projections"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "statistical models",
+       "النماذج الإحصائية"
+      ],
+      [
+       "data behavior",
+       "سلوك البيانات"
+      ],
+      [
+       "forecast",
+       "تنبؤ"
+      ]
+     ],
+     "explain": "النماذج الإحصائية بتقرأ نمط البيانات التاريخية وتمدّه للمستقبل. توقعات الخبراء رأي، وتعلّم الآلة أوسع من مجرد قراءة السلوك."
     },
     {
      "n": "103",
@@ -1168,7 +2594,22 @@ window.APP_DATA = {
       "By reducing liabilities",
       "By outsourcing all funds"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial planning",
+       "التخطيط المالي"
+      ],
+      [
+       "balancing",
+       "الموازنة بين"
+      ],
+      [
+       "risks and costs",
+       "المخاطر والتكاليف"
+      ]
+     ],
+     "explain": "التخطيط المالي بيساعد المستثمر إنه يشوف إزاي المخاطر متوازنة مع التكاليف. مفيش حاجة بتشيل المخاطرة كلها."
     },
     {
      "n": "104",
@@ -1179,7 +2620,22 @@ window.APP_DATA = {
       "It focuses solely on cash flow.",
       "It calculates net worth."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "pro forma budget",
+       "الميزانية التقديرية"
+      ],
+      [
+       "future performance",
+       "الأداء المستقبلي"
+      ],
+      [
+       "decision-making",
+       "اتخاذ القرار"
+      ]
+     ],
+     "explain": "الميزانية التقديرية بتتوقع أداء المستقبل، فبتساعدك تاخد قرار قبل ما تصرف. مش بديل عن البيانات التاريخية."
     },
     {
      "n": "105",
@@ -1190,7 +2646,18 @@ window.APP_DATA = {
       "It replaces all forecasting methods.",
       "It eliminates the need for external advice."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "liquidity",
+       "السيولة"
+      ],
+      [
+       "obligations",
+       "الالتزامات المالية"
+      ]
+     ],
+     "explain": "الخطة المالية بتضمن إن عندك سيولة كفاية وتوضّح إزاي هتسدد التزاماتك في وقتها."
     },
     {
      "n": "106",
@@ -1201,7 +2668,22 @@ window.APP_DATA = {
       "To prevent external audits",
       "To avoid investor involvement"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "actionable",
+       "قابل للتنفيذ"
+      ],
+      [
+       "adjustable",
+       "قابل للتعديل"
+      ],
+      [
+       "complicated",
+       "معقّد"
+      ]
+     ],
+     "explain": "الخطة لازم تكون بسيطة عشان تنفّذها وتعدّلها بسهولة، وتفهمها انت والمستثمر. التعقيد بيمنع التنفيذ."
     },
     {
      "n": "107",
@@ -1212,7 +2694,22 @@ window.APP_DATA = {
       "Net income after taxes",
       "Forecasted revenue"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "assets",
+       "الأصول"
+      ],
+      [
+       "obligations",
+       "الالتزامات"
+      ],
+      [
+       "net income",
+       "صافي الدخل"
+      ]
+     ],
+     "explain": "الأصول هي كل حاجة ليها قيمة ويملكها الشخص أو الشركة (كاش، معدات، مخزون). الالتزامات هي اللي عليها."
     },
     {
      "n": "108",
@@ -1223,7 +2720,18 @@ window.APP_DATA = {
       "It is unnecessary in modern financial plans.",
       "It only analyzes past performance."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "AI",
+       "الذكاء الاصطناعي"
+      ],
+      [
+       "human expertise",
+       "الخبرة البشرية"
+      ]
+     ],
+     "explain": "الذكاء الاصطناعي بيحسّن التخطيط المالي (تحليل وتوقع أسرع)، بس مينفعش تعتمد عليه لوحده، لازم خبرة بشرية تراجع."
     },
     {
      "n": "109",
@@ -1234,7 +2742,18 @@ window.APP_DATA = {
       "Inclusion of multiple strategies",
       "Dependency on external consultants"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "clear to the point",
+       "واضح ومباشر"
+      ],
+      [
+       "unnecessary complexity",
+       "تعقيد غير لازم"
+      ]
+     ],
+     "explain": "«Clear to the point» معناها من غير تعقيد زيادة: الأرقام والرسالة توصل بسرعة."
     },
     {
      "n": "110",
@@ -1245,7 +2764,22 @@ window.APP_DATA = {
       "Industrial lacks creativity",
       "Service lacks growth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ],
+      [
+       "industrial sector",
+       "القطاع الصناعي"
+      ],
+      [
+       "investment",
+       "الاستثمار"
+      ]
+     ],
+     "explain": "الريادي بيبدأ بالخدمات لأن الاستثمار المطلوب أقل بكتير من الصناعة (مفيش معدات ومصنع)."
     },
     {
      "n": "111",
@@ -1256,7 +2790,22 @@ window.APP_DATA = {
       "Sustained growth and impact",
       "Increased dependence"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "electronic business",
+       "الأعمال الإلكترونية"
+      ],
+      [
+       "low capital",
+       "رأس مال قليل"
+      ],
+      [
+       "sustained growth",
+       "نمو مستمر"
+      ]
+     ],
+     "explain": "المشاريع الإلكترونية بتقدر تنمو وتأثر في السوق برأس مال قليل، لأن التكلفة الأساسية مش مادية زي محل أو مصنع."
     },
     {
      "n": "112",
@@ -1267,7 +2816,22 @@ window.APP_DATA = {
       "To reveal hidden aspects and propose solutions",
       "To calculate cash flow"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "financial adviser",
+       "المستشار المالي"
+      ],
+      [
+       "hidden aspects",
+       "جوانب مخفية"
+      ],
+      [
+       "solutions",
+       "حلول"
+      ]
+     ],
+     "explain": "دور المستشار المالي إنه يكشف جوانب مخفية في أرقامك (مشاكل أو فرص) ويقترح حلول. مش مجرد حساب تدفق نقدي."
     },
     {
      "n": "113",
@@ -1278,7 +2842,26 @@ window.APP_DATA = {
       "Creation",
       "Risk Taking"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "manager",
+       "المدير"
+      ],
+      [
+       "entrepreneur",
+       "الريادي"
+      ],
+      [
+       "accountability",
+       "المسؤولية / المحاسبة"
+      ],
+      [
+       "risk taking",
+       "تحمّل المخاطرة"
+      ]
+     ],
+     "explain": "القاسم المشترك بين المدير والريادي هو المسؤولية (Accountability) عن النتائج. المبادرة والإبداع والمخاطرة صفات الريادي أكتر."
     },
     {
      "n": "114",
@@ -1289,7 +2872,18 @@ window.APP_DATA = {
       "Being as a Form of business organization.",
       "stiffness of work hours"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "benefit of entrepreneurship",
+       "فايدة ريادة الأعمال"
+      ],
+      [
+       "stiffness of work hours",
+       "جمود ساعات العمل"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادة بتبني الاقتصاد وتلبّي احتياجات العملاء وشكل من أشكال تنظيم الأعمال. «جمود ساعات العمل» عيب مش فايدة."
     },
     {
      "n": "115",
@@ -1300,7 +2894,22 @@ window.APP_DATA = {
       "Vision",
       "doubt"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "key elements",
+       "العناصر الأساسية"
+      ],
+      [
+       "vision",
+       "الرؤية"
+      ],
+      [
+       "doubt",
+       "الشك"
+      ]
+     ],
+     "explain": "السؤال بالنفي: عناصر الريادة ابتكار ومخاطرة ورؤية. الشك عكس الرؤية، فمش من العناصر."
     },
     {
      "n": "116",
@@ -1311,7 +2920,18 @@ window.APP_DATA = {
       "It enhances the ability to recognize opportunities",
       "It makes entrepreneurs risk-averse"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "prior knowledge",
+       "المعرفة السابقة"
+      ],
+      [
+       "opportunity recognition",
+       "تعرّف الفرص"
+      ]
+     ],
+     "explain": "اللي عنده معرفة سابقة بمجال معيّن بيشوف الفرص فيه أسرع من غيره، لأن بيقدر يفسّر التفاصيل."
     },
     {
      "n": "117",
@@ -1322,7 +2942,22 @@ window.APP_DATA = {
       "Blaming others for the failure",
       "Avoiding any future entrepreneurial activities"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "loss orientation",
+       "توجّه الخسارة"
+      ],
+      [
+       "coping",
+       "التعامل مع"
+      ],
+      [
+       "failure",
+       "الفشل"
+      ]
+     ],
+     "explain": "توجّه الخسارة معناه إنك تتوقف عند الفشل وتحلّل أسبابه. عكسه توجّه التعافي اللي بيمشي لقدام."
     },
     {
      "n": "118",
@@ -1333,7 +2968,22 @@ window.APP_DATA = {
       "It increases the confidence to pursue entrepreneurial activities",
       "It makes entrepreneurs overconfident"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "entrepreneurial self-efficacy",
+       "الثقة الذاتية الريادية"
+      ],
+      [
+       "confidence",
+       "الثقة"
+      ],
+      [
+       "intentions",
+       "النوايا"
+      ]
+     ],
+     "explain": "الثقة الذاتية الريادية = إيمانك بقدرتك على تنفيذ مهام المشروع، وده بيرفع احتمالية إنك تبدأ فعلاً."
     },
     {
      "n": "119",
@@ -1344,7 +2994,18 @@ window.APP_DATA = {
       "Relying on external funding for new ventures",
       "Following a strict business plan"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "bricolage",
+       "الترقيع الإبداعي / استخدام المتاح"
+      ],
+      [
+       "existing resources",
+       "الموارد الموجودة"
+      ]
+     ],
+     "explain": "Bricolage معناه تعمل حاجة جديدة من اللي في إيدك أصلاً، بدمج موارد موجودة بطريقة مختلفة بدل ما تجيب موارد جديدة."
     },
     {
      "n": "120",
@@ -1355,7 +3016,18 @@ window.APP_DATA = {
       "Conducting a SWOT analysis",
       "Implementing a social media plan"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "marketing plan",
+       "الخطة التسويقية"
+      ],
+      [
+       "business situation",
+       "موقف المشروع"
+      ]
+     ],
+     "explain": "أول خطوة في الخطة التسويقية هي تحديد موقف المشروع الحالي (فين احنا دلوقتي)، وبعدها التحليل والاستراتيجية."
     },
     {
      "n": "121",
@@ -1366,7 +3038,22 @@ window.APP_DATA = {
       "Avoiding analytics tools",
       "Promoting only the brand in every post"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "social media plan",
+       "خطة السوشيال ميديا"
+      ],
+      [
+       "negative feedback",
+       "التقييمات السلبية"
+      ],
+      [
+       "engagement",
+       "تفاعل"
+      ]
+     ],
+     "explain": "الخطة بتحتاج نشر منتظم ورد على التقييمات السلبية، مش نشر براند بس ولا تجاهل العملاء."
     },
     {
      "n": "122",
@@ -1377,7 +3064,18 @@ window.APP_DATA = {
       "To implement a social media plan",
       "To analyze customer feedback"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "situation analysis",
+       "تحليل الموقف"
+      ],
+      [
+       "review",
+       "مراجعة"
+      ]
+     ],
+     "explain": "تحليل الموقف بيراجع تاريخ الشركة (فين كانت وإيه اللي حصل)، عشان تبني عليه قرارات التسويق."
     },
     {
      "n": "123",
@@ -1388,7 +3086,22 @@ window.APP_DATA = {
       "Inflexibility in the marketing mix",
       "Focus on heterogeneous market segments"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "strength",
+       "نقطة قوة"
+      ],
+      [
+       "market segment",
+       "شريحة سوق"
+      ],
+      [
+       "heterogeneous",
+       "غير متجانس"
+      ]
+     ],
+     "explain": "من نقاط القوة إن السوق مقسّم شرائح مختلفة تتعامل مع كل واحدة بمنتج/رسالة مناسبة. الاعتماد على بيانات خارجية والتعقيد عيوب."
     },
     {
      "n": "124",
@@ -1399,7 +3112,22 @@ window.APP_DATA = {
       "Relies heavily on social media ads",
       "Focuses solely on pricing"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "B2B marketing",
+       "التسويق بين الشركات"
+      ],
+      [
+       "direct channels",
+       "قنوات مباشرة"
+      ],
+      [
+       "trade magazines",
+       "مجلات التجارة"
+      ]
+     ],
+     "explain": "التسويق B2B بيبيع لشركات مش لأفراد، فبيستخدم قنوات مباشرة ومجلات تجارية ومندوبين، لأن العدد أقل والصفقة أكبر."
     },
     {
      "n": "125",
@@ -1410,7 +3138,22 @@ window.APP_DATA = {
       "Avoiding customer segmentation",
       "Generalized assumptions"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "marketing goals",
+       "أهداف التسويق"
+      ],
+      [
+       "quantifiable",
+       "قابل للقياس"
+      ],
+      [
+       "market share",
+       "الحصة السوقية"
+      ]
+     ],
+     "explain": "أهداف التسويق لازم تكون قابلة للقياس (حصة سوق، أرباح، عدد عملاء)، مش كلام عام."
     },
     {
      "n": "126",
@@ -1422,7 +3165,22 @@ window.APP_DATA = {
       "Surveys"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "primary data",
+       "بيانات أولية"
+      ],
+      [
+       "trade magazines",
+       "مجلات التجارة"
+      ],
+      [
+       "surveys",
+       "استبيانات"
+      ]
+     ],
+     "explain": "السؤال بالنفي: البيانات الأولية بتتجمّع من الناس (استبيان، ملاحظة، مجموعة نقاش). مجلات التجارة مصدر ثانوي."
     },
     {
      "n": "127",
@@ -1433,7 +3191,22 @@ window.APP_DATA = {
       "Should avoid performance criteria",
       "Needs to focus only on competitors"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "effective marketing plan",
+       "خطة تسويق فعّالة"
+      ],
+      [
+       "flexible",
+       "مرن"
+      ],
+      [
+       "performance criteria",
+       "معايير الأداء"
+      ]
+     ],
+     "explain": "الخطة الفعّالة مرنة، وفيها معايير أداء تقيس بيها النتيجة. التعقيد مش مطلوب."
     },
     {
      "n": "128",
@@ -1445,7 +3218,30 @@ window.APP_DATA = {
       "Promotion"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "4Ps",
+       "العناصر الأربعة"
+      ],
+      [
+       "product",
+       "المنتج"
+      ],
+      [
+       "price",
+       "السعر"
+      ],
+      [
+       "place",
+       "التوزيع"
+      ],
+      [
+       "promotion",
+       "الترويج"
+      ]
+     ],
+     "explain": "الـ4Ps هي المنتج والسعر والتوزيع والترويج. «People» من العناصر الإضافية في الخدمات مش من الـ4Ps الأصلية."
     },
     {
      "n": "129",
@@ -1456,7 +3252,22 @@ window.APP_DATA = {
       "To avoid unexpected contingencies",
       "To eliminate flexibility in the plan"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "budgeting",
+       "إعداد الميزانية"
+      ],
+      [
+       "allocate costs",
+       "توزيع التكاليف"
+      ],
+      [
+       "sales forecast",
+       "توقع المبيعات"
+      ]
+     ],
+     "explain": "الميزانية بتوزّع التكلفة على الأنشطة على حسب توقعات المبيعات، مش بتقلّل الأنشطة."
     },
     {
      "n": "130",
@@ -1467,7 +3278,18 @@ window.APP_DATA = {
       "Prioritize customer diversity over segmentation",
       "Avoid targeting specific market segments"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market segmentation",
+       "تقسيم السوق"
+      ],
+      [
+       "homogeneous groups",
+       "مجموعات متجانسة"
+      ]
+     ],
+     "explain": "تقسيم السوق = تجميع العملاء في مجموعات متشابهة الاحتياجات، عشان تكلّم كل مجموعة برسالة مناسبة."
     },
     {
      "n": "131",
@@ -1478,7 +3300,18 @@ window.APP_DATA = {
       "To avoid monitoring performance criteria",
       "To eliminate the need for budgeting"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "flexibility",
+       "المرونة"
+      ],
+      [
+       "market conditions",
+       "ظروف السوق"
+      ]
+     ],
+     "explain": "المرونة مهمة عشان تعدّل الخطة لما ظروف السوق تتغير، بدل ما تفضل ماشي على خطة قديمة."
     },
     {
      "n": "132",
@@ -1490,7 +3323,22 @@ window.APP_DATA = {
       "Social media posts"
      ],
      "a": 1,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "secondary data",
+       "بيانات ثانوية"
+      ],
+      [
+       "focus groups",
+       "مجموعات نقاش"
+      ],
+      [
+       "government agencies",
+       "جهات حكومية"
+      ]
+     ],
+     "explain": "السؤال بالنفي: مجلات التجارة والجهات الحكومية والسوشيال ميديا بيانات جاهزة (ثانوية). مجموعات النقاش بيانات أولية."
     },
     {
      "n": "133",
@@ -1501,7 +3349,22 @@ window.APP_DATA = {
       "Lack of access to reporting tools",
       "Avoiding customer engagement"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "pitfall",
+       "فخ / عيب"
+      ],
+      [
+       "over-promoting",
+       "الإفراط في الترويج"
+      ],
+      [
+       "engagement",
+       "تفاعل"
+      ]
+     ],
+     "explain": "من أكبر أخطاء السوشيال ميديا إن كل بوست يكون ترويج للبراند. الجمهور بينفر، والمحتوى المفيد هو اللي بيجيب تفاعل."
     },
     {
      "n": "134",
@@ -1512,7 +3375,22 @@ window.APP_DATA = {
       "A new product development strategy",
       "General guidelines for marketing"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "implementation",
+       "التنفيذ"
+      ],
+      [
+       "feedback",
+       "تقييم النتائج"
+      ],
+      [
+       "effectiveness",
+       "الفعالية"
+      ]
+     ],
+     "explain": "بعد التنفيذ الخطة لازم تدّيك فيدباك عن مدى فعاليتها، عشان تعرف تكمّل ولا تعدّل."
     },
     {
      "n": "135",
@@ -1523,7 +3401,22 @@ window.APP_DATA = {
       "Avoidance of monitoring and evaluation",
       "Dependency on external consultants"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "commitment",
+       "الالتزام"
+      ],
+      [
+       "adjustments",
+       "التعديلات"
+      ],
+      [
+       "monitoring",
+       "المتابعة"
+      ]
+     ],
+     "explain": "التنفيذ محتاج التزام باستراتيجية واضحة + تعديلات على الطريق + متابعة وتقييم. المرونة من غير مسؤولية مش تنفيذ."
     },
     {
      "n": "136",
@@ -1534,7 +3427,18 @@ window.APP_DATA = {
       "To avoid evaluating performance metrics",
       "To eliminate the need for strategy adjustments"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "cost-effective",
+       "فعّال من ناحية التكلفة"
+      ],
+      [
+       "resource allocation",
+       "توزيع الموارد"
+      ]
+     ],
+     "explain": "الميزانية بتضمن إن كل جنيه بيتصرف في المكان اللي بيرجّع نتيجة، مش مجرد تقليل المصروف."
     },
     {
      "n": "137",
@@ -1545,7 +3449,22 @@ window.APP_DATA = {
       "To set pricing strategies",
       "To analyze competitor performance"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "distribution (place)",
+       "التوزيع"
+      ],
+      [
+       "utility",
+       "المنفعة / القيمة"
+      ],
+      [
+       "target market",
+       "السوق المستهدف"
+      ]
+     ],
+     "explain": "التوزيع بيوصّل المنتج للسوق المستهدف في المكان والوقت المناسبين، فبيدي المنتج منفعة (Utility)."
     },
     {
      "n": "138",
@@ -1556,7 +3475,22 @@ window.APP_DATA = {
       "Avoiding the problem",
       "Creating a financial report"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "mind mapping",
+       "الخريطة الذهنية"
+      ],
+      [
+       "complex problem",
+       "مشكلة معقّدة"
+      ],
+      [
+       "creativity",
+       "الإبداع"
+      ]
+     ],
+     "explain": "الخريطة الذهنية بتفكّك المشكلة لفروع وتوريك كل الحلول المحتملة، فبتساعدك تلاقي حل إبداعي."
     },
     {
      "n": "139",
@@ -1567,7 +3501,18 @@ window.APP_DATA = {
       "To avoid market segmentation",
       "To define only promotional strategies"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "marketing mix",
+       "المزيج التسويقي"
+      ],
+      [
+       "integrate",
+       "دمج"
+      ]
+     ],
+     "explain": "المزيج التسويقي بيجمع المنتج والسعر والتوزيع والترويج في خطة واحدة مترابطة."
     },
     {
      "n": "140",
@@ -1578,7 +3523,22 @@ window.APP_DATA = {
       "Hard worker",
       "Improver"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "idealist",
+       "المثالي"
+      ],
+      [
+       "optimizer",
+       "المُحسِّن"
+      ],
+      [
+       "innovative",
+       "مبتكر"
+      ]
+     ],
+     "explain": "من أنواع الرياديين في المحاضرة: المثالي (Idealist) هو الأكتر ابتكارًا وإبداعًا بطبيعته."
     },
     {
      "n": "141",
@@ -1589,7 +3549,22 @@ window.APP_DATA = {
       "A strategic tool to outline a business idea in one page",
       "A list of business contacts"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "business model canvas",
+       "لوحة نموذج العمل"
+      ],
+      [
+       "strategic tool",
+       "أداة استراتيجية"
+      ],
+      [
+       "one page",
+       "صفحة واحدة"
+      ]
+     ],
+     "explain": "الـCanvas أداة استراتيجية بتلخّص فكرة المشروع كله في صفحة واحدة: العملاء والقيمة والقنوات والتكاليف."
     },
     {
      "n": "142",
@@ -1600,7 +3575,18 @@ window.APP_DATA = {
       "By offering limited services",
       "By ignoring customer feedback"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "customer satisfaction",
+       "رضا العملاء"
+      ],
+      [
+       "quality of service",
+       "جودة الخدمة"
+      ]
+     ],
+     "explain": "رضا العميل بييجي من إنك تحلّ احتياجه بجودة عالية. السعر العالي لوحده أو الخدمة المحدودة بيقلّله."
     },
     {
      "n": "143",
@@ -1611,7 +3597,19 @@ window.APP_DATA = {
       "Providing the same service as everyone else",
       "Selling at higher prices"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "competitive advantage",
+       "الميزة التنافسية"
+      ],
+      [
+       "unique features",
+       "ميزات فريدة"
+      ]
+     ],
+     "explain": "الميزة التنافسية = قيمة أحسن أو ميزة مختلفة عن المنافسين، مش سعر أعلى ولا نفس الخدمة.",
+     "dup": "60"
     },
     {
      "n": "144",
@@ -1622,7 +3620,19 @@ window.APP_DATA = {
       "It helps in setting business goals",
       "It creates detailed financial plans"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "brainstorming",
+       "العصف الذهني"
+      ],
+      [
+       "without judgment",
+       "من غير حكم"
+      ]
+     ],
+     "explain": "العصف الذهني بيولّد أفكار كتير في جو من غير نقد، وبعدها تختار. ده اللي بيخليه مفيد في توليد الأفكار.",
+     "dup": "59"
     },
     {
      "n": "145",
@@ -1633,7 +3643,22 @@ window.APP_DATA = {
       "Self-service",
       "Co-creation"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "self-service",
+       "الخدمة الذاتية"
+      ],
+      [
+       "customer relationship",
+       "علاقة العميل"
+      ],
+      [
+       "cost-effective",
+       "الأقل تكلفة"
+      ]
+     ],
+     "explain": "الخدمة الذاتية أرخص أنواع العلاقات للشركات الكبيرة، لأن العميل بيخدم نفسه من غير موظف لكل عميل."
     },
     {
      "n": "146",
@@ -1644,7 +3669,18 @@ window.APP_DATA = {
       "To prioritize cost reductions",
       "To avoid targeting specific audiences"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market segmentation",
+       "تقسيم السوق"
+      ],
+      [
+       "similar customer groups",
+       "مجموعات عملاء متشابهة"
+      ]
+     ],
+     "explain": "هدف التقسيم إنك تحدد مجموعات عملاء متشابهة تخدمها برسالة مناسبة، مش تجميع الكل في سلة واحدة."
     },
     {
      "n": "147",
@@ -1655,7 +3691,22 @@ window.APP_DATA = {
       "It focuses only on budget reviews",
       "It limits adjustments to strategies"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "performance criteria",
+       "معايير الأداء"
+      ],
+      [
+       "monitored",
+       "متابَع"
+      ],
+      [
+       "controlled",
+       "متحكَّم فيه"
+      ]
+     ],
+     "explain": "الخطة بتحدد معايير أداء تقدر تراقبها وتتحكم فيها (مبيعات، عملاء، تكلفة)، عشان تعرف تنجح ولا لأ."
     },
     {
      "n": "148",
@@ -1666,7 +3717,23 @@ window.APP_DATA = {
       "Pessimism",
       "Procrastination"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "risk-taking",
+       "تحمّل المخاطرة"
+      ],
+      [
+       "pessimism",
+       "التشاؤم"
+      ],
+      [
+       "procrastination",
+       "التسويف"
+      ]
+     ],
+     "explain": "الريادي الناجح بياخد مخاطرة محسوبة. التردد والتشاؤم والتسويف صفات عكسية.",
+     "dup": "9"
     },
     {
      "n": "149",
@@ -1677,7 +3744,23 @@ window.APP_DATA = {
       "Copying another business idea",
       "Expanding into a new location"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "new idea",
+       "فكرة جديدة"
+      ],
+      [
+       "market",
+       "السوق"
+      ]
+     ],
+     "explain": "الابتكار إنك تجيب فكرة أو منتج جديد للسوق، مش تقليد ولا تكرار للي موجود.",
+     "dup": "47"
     },
     {
      "n": "150",
@@ -1688,7 +3771,22 @@ window.APP_DATA = {
       "It is based on competitors' websites",
       "It avoids customer feedback"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "primary data",
+       "بيانات أولية"
+      ],
+      [
+       "interviews",
+       "مقابلات"
+      ],
+      [
+       "surveys",
+       "استبيانات"
+      ]
+     ],
+     "explain": "البيانات الأولية بتتجمّع من العملاء مباشرة: مقابلات واستبيانات. تقارير الحكومة ومواقع المنافسين بيانات ثانوية."
     }
    ]
   },
@@ -1707,7 +3805,19 @@ window.APP_DATA = {
       "A multinational tech company",
       "A government agency"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "small enterprise",
+       "مشروع صغير"
+      ],
+      [
+       "multinational",
+       "متعدد الجنسيات"
+      ]
+     ],
+     "explain": "المشروع الصغير مستقل وملكية محدودة وعدد موظفينه قليل. المخبز المحلي بـ15 موظف مثال واضح.",
+     "dup": "14"
     },
     {
      "n": "152",
@@ -1718,7 +3828,23 @@ window.APP_DATA = {
       "Hiring more bakers",
       "Finding suppliers for packaging materials"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market research",
+       "بحث السوق"
+      ],
+      [
+       "in demand",
+       "مطلوب"
+      ],
+      [
+       "local area",
+       "المنطقة المحلية"
+      ]
+     ],
+     "explain": "بحث السوق بيفيدك تعرف إيه المخبوزات المطلوبة في المنطقة قبل ما تفتح، مش لون الشعار ولا توظيف خبازين.",
+     "dup": "90"
     },
     {
      "n": "153",
@@ -1729,7 +3855,22 @@ window.APP_DATA = {
       "Ignoring competitor analysis",
       "Avoiding any form of data collection"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "preparation stage",
+       "مرحلة الإعداد"
+      ],
+      [
+       "creative process",
+       "العملية الإبداعية"
+      ],
+      [
+       "gathering information",
+       "جمع المعلومات"
+      ]
+     ],
+     "explain": "مرحلة الإعداد في العملية الإبداعية = تجميع المعلومات وتحليلها قبل توليد الأفكار. التنفيذ من غير إعداد بيطلع عشوائي."
     },
     {
      "n": "154",
@@ -1740,7 +3881,22 @@ window.APP_DATA = {
       "Tech businesses are risk-free",
       "Restaurants don't require market analysis"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "risk factors",
+       "عوامل المخاطرة"
+      ],
+      [
+       "evolving markets",
+       "أسواق سريعة التغيّر"
+      ],
+      [
+       "market changes",
+       "تغيرات السوق"
+      ]
+     ],
+     "explain": "المطعم سوقه أهدى وأبطأ في التغيّر، أما التكنولوجيا فسوقها بيتغير بسرعة، فالمخاطرة والتقادم أعلى."
     },
     {
      "n": "155",
@@ -1751,7 +3907,23 @@ window.APP_DATA = {
       "To outline the business's objectives and strategy",
       "To decide the company's dress code"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "business plan",
+       "خطة العمل"
+      ],
+      [
+       "objective",
+       "هدف"
+      ],
+      [
+       "strategy",
+       "استراتيجية"
+      ]
+     ],
+     "explain": "هدف خطة العمل تحديد أهداف المشروع والاستراتيجية. قرارات زي الأجازات أو اللبس مش من شغل الخطة.",
+     "dup": "16"
     },
     {
      "n": "156",
@@ -1762,7 +3934,22 @@ window.APP_DATA = {
       "No competition",
       "Easy access to unlimited resources"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cash flow",
+       "التدفق النقدي"
+      ],
+      [
+       "sales fluctuations",
+       "تقلبات المبيعات"
+      ],
+      [
+       "small business",
+       "المشروع الصغير"
+      ]
+     ],
+     "explain": "أكبر مشكلة للمشروعات الصغيرة إن الكاش والمبيعات متقلبين ومش مضمونين، فبتقع في أزمات سيولة."
     },
     {
      "n": "157",
@@ -1773,7 +3960,22 @@ window.APP_DATA = {
       "Standardize customer interactions for efficiency.",
       "Focus exclusively on mass-market strategies."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "economies of scope",
+       "اقتصاديات النطاق"
+      ],
+      [
+       "product lines",
+       "خطوط المنتجات"
+      ],
+      [
+       "economies of scale",
+       "اقتصاديات الحجم"
+      ]
+     ],
+     "explain": "اقتصاديات النطاق = تقليل التكلفة بتنويع المنتجات (نفس الموارد بتخدم منتجات كتير). اقتصاديات الحجم بتقلّل التكلفة بزيادة الكمية."
     },
     {
      "n": "158",
@@ -1784,7 +3986,22 @@ window.APP_DATA = {
       "Hard worker",
       "Improver"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "optimizer",
+       "المُحسِّن / المتفائل"
+      ],
+      [
+       "outlook on life",
+       "نظرة للحياة"
+      ],
+      [
+       "optimistic",
+       "متفائل"
+      ]
+     ],
+     "explain": "في تصنيف المحاضرة، النوع اللي نظرته للحياة إيجابية ومتفائلة = Optimizer."
     },
     {
      "n": "159",
@@ -1795,7 +4012,19 @@ window.APP_DATA = {
       "By offering limited services",
       "By ignoring customer feedback"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "customer satisfaction",
+       "رضا العملاء"
+      ],
+      [
+       "quality of service",
+       "جودة الخدمة"
+      ]
+     ],
+     "explain": "رضا العميل بييجي من حلّ احتياجه بجودة عالية، مش من سعر عالي ولا تجاهل شكواه.",
+     "dup": "142"
     },
     {
      "n": "160",
@@ -1806,7 +4035,22 @@ window.APP_DATA = {
       "Small enterprises always succeed",
       "Large enterprises do not face competition"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "capital",
+       "رأس المال"
+      ],
+      [
+       "employees",
+       "عدد الموظفين"
+      ],
+      [
+       "large enterprise",
+       "مشروع كبير"
+      ]
+     ],
+     "explain": "الفرق الأساسي: المشروع الصغير موظفينه أقل ورأس ماله أقل. الإبداع والنجاح مش مرتبطين بالحجم."
     },
     {
      "n": "161",
@@ -1818,7 +4062,22 @@ window.APP_DATA = {
       "Improver"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "hard worker",
+       "المجتهد"
+      ],
+      [
+       "maximum effort",
+       "أقصى مجهود"
+      ],
+      [
+       "long hours",
+       "ساعات طويلة"
+      ]
+     ],
+     "explain": "النوع اللي بيبذل أقصى مجهود ومش متضايق من ساعات العمل الطويلة = Hard Worker."
     },
     {
      "n": "162",
@@ -1829,7 +4088,22 @@ window.APP_DATA = {
       "Maturity and expansion",
       "Liquidity event"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "entrepreneurial life cycle",
+       "دورة حياة المشروع الريادي"
+      ],
+      [
+       "scaling",
+       "التوسّع"
+      ],
+      [
+       "liquidity event",
+       "حدث التسييل"
+      ]
+     ],
+     "explain": "مرحلة النضج والتوسّع (Maturity and Expansion) هي اللي فيها تكبير العمليات والنمو. التسييل هو الخروج/البيع."
     },
     {
      "n": "163",
@@ -1840,7 +4114,22 @@ window.APP_DATA = {
       "They reduce the need for market research",
       "They ensure immediate success"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial intentions",
+       "النوايا الريادية"
+      ],
+      [
+       "motivational factors",
+       "العوامل المحفّزة"
+      ],
+      [
+       "behavior",
+       "السلوك"
+      ]
+     ],
+     "explain": "النوايا الريادية بتجمع العوامل اللي بتدفعك تبدأ (دافع، ثقة، فرصة)، فبتفسّر ليه ناس بتبدأ وناس لأ."
     },
     {
      "n": "164",
@@ -1851,7 +4140,22 @@ window.APP_DATA = {
       "Human resources",
       "Financial resources"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "financial capital",
+       "رأس المال المالي"
+      ],
+      [
+       "physical resources",
+       "موارد مادية"
+      ],
+      [
+       "human resources",
+       "موارد بشرية"
+      ]
+     ],
+     "explain": "رأس المال (الكاش والتمويل) من الموارد المالية. الموارد المادية زي المعدات، والبشرية زي الفريق."
     },
     {
      "n": "165",
@@ -1862,7 +4166,22 @@ window.APP_DATA = {
       "Focusing on short-term profits",
       "Discouraging teamwork"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "entrepreneurial culture",
+       "ثقافة ريادية"
+      ],
+      [
+       "experimentation",
+       "التجريب"
+      ],
+      [
+       "stability",
+       "الاستقرار"
+      ]
+     ],
+     "explain": "الثقافة الريادية بتشجّع الأفكار الجديدة والتجريب وتحمّل الفشل كتعلّم. الحفاظ على الاستقرار بس بيقتل الابتكار."
     },
     {
      "n": "166",
@@ -1873,7 +4192,22 @@ window.APP_DATA = {
       "Hard worker",
       "Improver"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "improver",
+       "المُحسِّن الأخلاقي"
+      ],
+      [
+       "ethical",
+       "أخلاقي"
+      ],
+      [
+       "moral",
+       "معنوي / أخلاقي"
+      ]
+     ],
+     "explain": "في تصنيف المحاضرة، النوع اللي عايز مشروع أخلاقي وقيمي = Improver."
     },
     {
      "n": "167",
@@ -1884,7 +4218,19 @@ window.APP_DATA = {
       "Avoiding the problem",
       "Creating a financial report"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "mind mapping",
+       "الخريطة الذهنية"
+      ],
+      [
+       "complex problem",
+       "مشكلة معقّدة"
+      ]
+     ],
+     "explain": "الخريطة الذهنية بتفتّح المشكلة لفروع وتوريك كل الحلول الممكنة، فبتساعد على حل إبداعي.",
+     "dup": "138"
     },
     {
      "n": "168",
@@ -1895,7 +4241,23 @@ window.APP_DATA = {
       "To calculate taxes",
       "To purchase stock for the business"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market research",
+       "بحث السوق"
+      ],
+      [
+       "competitors",
+       "المنافسين"
+      ],
+      [
+       "customer needs",
+       "احتياجات العملاء"
+      ]
+     ],
+     "explain": "بحث السوق بيعرّفك مين المنافسين وإيه اللي العملاء عايزينه، وده أساس أي قرار.",
+     "dup": "49"
     },
     {
      "n": "169",
@@ -1906,7 +4268,23 @@ window.APP_DATA = {
       "Low levels of responsibility",
       "Fixed working hours"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "disadvantage",
+       "عيب"
+      ],
+      [
+       "financial risk",
+       "مخاطرة مالية"
+      ],
+      [
+       "job security",
+       "أمان وظيفي"
+      ]
+     ],
+     "explain": "عيب الريادة الأساسي المخاطرة المالية وعدم وجود راتب أو أمان وظيفي مضمون.",
+     "dup": "77"
     },
     {
      "n": "170",
@@ -1917,7 +4295,19 @@ window.APP_DATA = {
       "A strategic tool to outline a business idea in one page",
       "A list of business contacts"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "business model canvas",
+       "لوحة نموذج العمل"
+      ],
+      [
+       "one page",
+       "صفحة واحدة"
+      ]
+     ],
+     "explain": "الـCanvas أداة استراتيجية بتلخّص فكرة المشروع كله في صفحة واحدة، مش جدول مالي ولا لوحة ديكور.",
+     "dup": "141"
     },
     {
      "n": "171",
@@ -1928,7 +4318,18 @@ window.APP_DATA = {
       "To identify the best time to quit",
       "To avoid competition entirely"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "competitor analysis",
+       "تحليل المنافس"
+      ],
+      [
+       "differentiation",
+       "التميّز / الاختلاف"
+      ]
+     ],
+     "explain": "تحليل المنافس هدفه تلاقي فرصة تميّز وتحسين، مش تقلد خطته بالحرف."
     },
     {
      "n": "172",
@@ -1939,7 +4340,22 @@ window.APP_DATA = {
       "To avoid market risks",
       "To ensure short-term gains"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "strategic orientation",
+       "التوجّه الاستراتيجي"
+      ],
+      [
+       "opportunities",
+       "الفرص"
+      ],
+      [
+       "controlled resources",
+       "الموارد المتاحة"
+      ]
+     ],
+     "explain": "التوجّه الاستراتيجي الريادي معناه إن القرارات مبنية على الفرص المتاحة، مش بس على الموارد اللي تحت إيدك."
     },
     {
      "n": "173",
@@ -1950,7 +4366,18 @@ window.APP_DATA = {
       "Service",
       "Real estate"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "limited resources",
+       "موارد محدودة"
+      ],
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ]
+     ],
+     "explain": "لو الموارد محدودة، قطاع الخدمات هو الأنسب لأنه مش محتاج معدات ومصنع زي الصناعة أو العقارات."
     },
     {
      "n": "174",
@@ -1961,7 +4388,18 @@ window.APP_DATA = {
       "High-tech industry",
       "Wholesale"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "community-oriented",
+       "موجّه للمجتمع"
+      ],
+      [
+       "social need",
+       "حاجة اجتماعية"
+      ]
+     ],
+     "explain": "المشروع الموجّه للمجتمع بيشتغل في خدمات بتلبّي احتياجات اجتماعية، مش رفاهية أو تكنولوجيا عالية التكلفة."
     },
     {
      "n": "175",
@@ -1972,7 +4410,22 @@ window.APP_DATA = {
       "Focusing solely on economies of scope.",
       "Eliminating variable costs."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "partnerships",
+       "الشراكات"
+      ],
+      [
+       "key partners",
+       "الشركاء الرئيسيين"
+      ],
+      [
+       "risk reduction",
+       "تقليل المخاطرة"
+      ]
+     ],
+     "explain": "الشراكات في الـCanvas بتيجي عشان تحصل على موارد مش عندك أو تقلّل المخاطرة والتكلفة. مش عشان تتهرب من العملاء."
     },
     {
      "n": "176",
@@ -1983,7 +4436,22 @@ window.APP_DATA = {
       "Effectuation allows goals to emerge over time, while causation plans the means to achieve a goal",
       "Effectuation relies solely on market research, while causation does not"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "effectuation",
+       "المنهج الاستثماري"
+      ],
+      [
+       "causation",
+       "المنهج السببي / التخطيطي"
+      ],
+      [
+       "emerge",
+       "تظهر تدريجيًا"
+      ]
+     ],
+     "explain": "الفرق: Causation بيبدأ بهدف واضح ويدوّر على الوسائل. Effectuation بيبدأ بالوسائل الموجودة ويسيب الأهداف تظهر مع الوقت."
     },
     {
      "n": "177",
@@ -1994,7 +4462,22 @@ window.APP_DATA = {
       "Hard worker",
       "Improver"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "visionary",
+       "صاحب الرؤية"
+      ],
+      [
+       "gauge the future",
+       "يقدّر المستقبل"
+      ],
+      [
+       "curious",
+       "فضولي"
+      ]
+     ],
+     "explain": "النوع اللي بيقدر يستشرف المستقبل وطبيعته فضولية = Visionary (صاحب الرؤية)."
     },
     {
      "n": "178",
@@ -2005,7 +4488,26 @@ window.APP_DATA = {
       "Usage fee",
       "Licensing"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "asset sale",
+       "بيع الأصل"
+      ],
+      [
+       "subscription fee",
+       "اشتراك"
+      ],
+      [
+       "licensing",
+       "ترخيص"
+      ],
+      [
+       "usage fee",
+       "رسوم استخدام"
+      ]
+     ],
+     "explain": "بيع ملكية حاجة مادية (منتج) = Asset Sale. الاشتراك والاستخدام والترخيص بيدّوا حق استخدام مش ملكية."
     },
     {
      "n": "179",
@@ -2016,7 +4518,18 @@ window.APP_DATA = {
       "It has no impact on entrepreneurial success",
       "It makes entrepreneurs risk-averse"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial alertness",
+       "اليقظة الريادية"
+      ],
+      [
+       "notice opportunities",
+       "ملاحظة الفرص"
+      ]
+     ],
+     "explain": "اليقظة الريادية = قدرتك تلاحظ فرصة في وسط الزحمة وتتحرك ناحيتها بسرعة."
     },
     {
      "n": "180",
@@ -2027,7 +4540,22 @@ window.APP_DATA = {
       "Innovation and creativity",
       "Expansion of existing businesses"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "creativity",
+       "الإبداع"
+      ],
+      [
+       "core idea",
+       "الفكرة الجوهرية"
+      ]
+     ],
+     "explain": "جوهر ريادة الأعمال الابتكار والإبداع: حاجة جديدة بتضيف قيمة. الربح نتيجة، والتوظيف والتوسّع نتائج تانية."
     },
     {
      "n": "181",
@@ -2038,7 +4566,23 @@ window.APP_DATA = {
       "Decreasing product quality",
       "Relying on personal intuition"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "manage risk",
+       "إدارة المخاطرة"
+      ],
+      [
+       "planning",
+       "التخطيط"
+      ],
+      [
+       "adaptation",
+       "التكيّف"
+      ]
+     ],
+     "explain": "المخاطرة بتتدار بالتخطيط والتكيّف مع تغيّر السوق، مش بتجاهل الاتجاهات أو الاعتماد على الإحساس.",
+     "dup": "45"
     },
     {
      "n": "182",
@@ -2049,7 +4593,22 @@ window.APP_DATA = {
       "Long-term gains",
       "Government support"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "create value",
+       "خلق قيمة"
+      ],
+      [
+       "exploiting resources",
+       "استغلال الموارد"
+      ],
+      [
+       "long-term gains",
+       "مكاسب طويلة المدى"
+      ]
+     ],
+     "explain": "حسب المحاضرة، الريادة خلق قيمة باستغلال الموارد، والعنصر الأساسي هو المكاسب طويلة المدى مش مصلحة شخصية سريعة."
     },
     {
      "n": "183",
@@ -2060,7 +4619,22 @@ window.APP_DATA = {
       "Negotiation",
       "Real-time market"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "pricing model",
+       "نموذج التسعير"
+      ],
+      [
+       "real-time market",
+       "السوق في الوقت الحقيقي"
+      ],
+      [
+       "dynamic pricing",
+       "تسعير ديناميكي"
+      ]
+     ],
+     "explain": "التسعير اللي بيتغير حسب ظروف السوق لحظة بلحظة = Real-time market pricing، زي أسعار الرحلات أو الفنادق."
     },
     {
      "n": "184",
@@ -2071,7 +4645,22 @@ window.APP_DATA = {
       "Number of employees",
       "Product prices"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "risk levels",
+       "مستوى المخاطرة"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "small enterprise",
+       "مشروع صغير"
+      ]
+     ],
+     "explain": "الفرق الجوهري بين الريادة والمشروع الصغير العادي هو مستوى المخاطرة والابتكار، مش عدد الموظفين ولا السعر."
     },
     {
      "n": "185",
@@ -2082,7 +4671,18 @@ window.APP_DATA = {
       "Agricultural sector",
       "Real estate"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "minimal capital",
+       "أقل رأس مال"
+      ],
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ]
+     ],
+     "explain": "قطاع الخدمات هو الأقل احتياجًا لرأس مال في البداية، لأن مفيش مخزون ولا معدات ثقيلة."
     },
     {
      "n": "186",
@@ -2093,7 +4693,22 @@ window.APP_DATA = {
       "Serving a wide range of undifferentiated customers.",
       "Providing separate offerings for unrelated market segments."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "mass market",
+       "السوق الجماهيري"
+      ],
+      [
+       "undifferentiated",
+       "غير مقسّم"
+      ],
+      [
+       "segment",
+       "شريحة"
+      ]
+     ],
+     "explain": "استراتيجية السوق الجماهيري بتخدم كل العملاء بنفس العرض من غير تخصيص، عكس الاستراتيجية المتخصصة."
     },
     {
      "n": "187",
@@ -2104,7 +4719,22 @@ window.APP_DATA = {
       "Financial only",
       "No risk"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "financial risk",
+       "مخاطرة مالية"
+      ],
+      [
+       "social risk",
+       "مخاطرة اجتماعية"
+      ],
+      [
+       "physical risk",
+       "مخاطرة جسدية"
+      ]
+     ],
+     "explain": "الريادة فيها مخاطرة مالية (خسارة فلوس) واجتماعية (سمعتك) وجسدية (صحتك ومجهودك). مش مالية بس."
     },
     {
      "n": "188",
@@ -2115,7 +4745,19 @@ window.APP_DATA = {
       "Open to all ideas",
       "Easy to start"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "industrial sector",
+       "القطاع الصناعي"
+      ],
+      [
+       "initial investment",
+       "الاستثمار المبدئي"
+      ]
+     ],
+     "explain": "الصناعة صعبة على الريادي الجديد لأنها محتاجة استثمار مبدئي كبير في معدات ومرافق.",
+     "dup": "92"
     },
     {
      "n": "189",
@@ -2126,7 +4768,19 @@ window.APP_DATA = {
       "Ensures sustainability and growth",
       "Reduces customer satisfaction"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "strategic planning",
+       "التخطيط الاستراتيجي"
+      ],
+      [
+       "sustainability",
+       "الاستدامة"
+      ]
+     ],
+     "explain": "التخطيط الاستراتيجي بيدّي المشروع اتجاه واستمرارية ونمو، مش بيحدّ الإبداع.",
+     "dup": "94"
     },
     {
      "n": "190",
@@ -2137,7 +4791,22 @@ window.APP_DATA = {
       "Entrepreneurial ideas are often costly",
       "Entrepreneurial ideas lack social impact"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial idea",
+       "فكرة ريادية"
+      ],
+      [
+       "traditional idea",
+       "فكرة تقليدية"
+      ],
+      [
+       "creativity",
+       "الإبداع"
+      ]
+     ],
+     "explain": "الفكرة الريادية بتتميز بالإبداع والتجديد، والفكرة التقليدية ماشية على المألوف من غير إضافة."
     },
     {
      "n": "191",
@@ -2148,7 +4817,19 @@ window.APP_DATA = {
       "Flourishing innovation",
       "Reduced societal problems"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "economic growth",
+       "النمو الاقتصادي"
+      ],
+      [
+       "lack of entrepreneurship",
+       "غياب الريادة"
+      ]
+     ],
+     "explain": "غياب الريادة بيبطّأ النمو الاقتصادي ويقلّل فرص العمل والابتكار.",
+     "dup": "36"
     },
     {
      "n": "192",
@@ -2159,7 +4840,18 @@ window.APP_DATA = {
       "Industrial manufacturing",
       "High-end services"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "societal impact",
+       "أثر اجتماعي"
+      ],
+      [
+       "community service",
+       "خدمة المجتمع"
+      ]
+     ],
+     "explain": "لو عايز أثر اجتماعي مباشر، خدمة المجتمع هي القطاع الأقرب لأنه بيحل مشاكل ناس حقيقية."
     },
     {
      "n": "193",
@@ -2170,7 +4862,18 @@ window.APP_DATA = {
       "Avoiding any form of innovation",
       "Relying on traditional business practices"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "sustainable entrepreneurship",
+       "الريادة المستدامة"
+      ],
+      [
+       "preserving nature",
+       "الحفاظ على الطبيعة"
+      ]
+     ],
+     "explain": "الريادة المستدامة بتوازن بين الفرصة الاقتصادية والحفاظ على البيئة والمجتمع، مش ربح بس."
     },
     {
      "n": "194",
@@ -2181,7 +4884,18 @@ window.APP_DATA = {
       "It discourages personal investment.",
       "It limits competition in the market."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "unemployment",
+       "البطالة"
+      ],
+      [
+       "job creation",
+       "خلق الوظائف"
+      ]
+     ],
+     "explain": "الريادة مهمة للمجتمع لأنها بتخلق وظائف وبتقلّل البطالة وبتدعم الاقتصاد."
     },
     {
      "n": "195",
@@ -2192,7 +4906,22 @@ window.APP_DATA = {
       "Innovating solutions to social problems",
       "Competing only with local businesses"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "role of entrepreneur",
+       "دور الريادي"
+      ],
+      [
+       "social problems",
+       "مشاكل اجتماعية"
+      ],
+      [
+       "innovating",
+       "الابتكار في الحل"
+      ]
+     ],
+     "explain": "دور الريادي إنه يجيب حلول مبتكرة لمشاكل (اقتصادية أو اجتماعية)، مش يمشي على النماذج الجاهزة."
     },
     {
      "n": "196",
@@ -2203,7 +4932,18 @@ window.APP_DATA = {
       "Eliminating job markets",
       "Reducing national income"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "economic growth",
+       "النمو الاقتصادي"
+      ],
+      [
+       "new technologies",
+       "تكنولوجيات جديدة"
+      ]
+     ],
+     "explain": "الريادة بتنمّي الاقتصاد بإدخال تقنيات وأساليب جديدة بترفع الإنتاجية وتفتح أسواق."
     },
     {
      "n": "197",
@@ -2214,7 +4954,22 @@ window.APP_DATA = {
       "Limits innovation need",
       "Increases government dependence"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "job creation",
+       "خلق فرص العمل"
+      ],
+      [
+       "poverty",
+       "الفقر"
+      ],
+      [
+       "economic stability",
+       "الاستقرار الاقتصادي"
+      ]
+     ],
+     "explain": "خلق فرص العمل بيقلّل الفقر ويدعم استقرار الاقتصاد، مش بيزوّد الاعتماد على الحكومة."
     },
     {
      "n": "198",
@@ -2225,7 +4980,22 @@ window.APP_DATA = {
       "Follows market norms",
       "Easily replicable"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "adds value",
+       "بيضيف قيمة"
+      ],
+      [
+       "risk",
+       "مخاطرة"
+      ],
+      [
+       "replicable",
+       "قابل للتكرار بسهولة"
+      ]
+     ],
+     "explain": "الفكرة الريادية بتتميز إنها فيها مخاطرة وبتضيف قيمة جديدة، مش مجرد تكرار لحاجة سهلة التقليد."
     },
     {
      "n": "199",
@@ -2236,7 +5006,18 @@ window.APP_DATA = {
       "High-cost industrial",
       "National wholesale"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "underserved community",
+       "مجتمع محروم من الخدمات"
+      ],
+      [
+       "small service business",
+       "مشروع خدمي صغير"
+      ]
+     ],
+     "explain": "المشروع الخدمي الصغير هو اللي بيقدر يوصل لمجتمع محتاج، لأن تكلفته أقل ومرونته أعلى."
     },
     {
      "n": "200",
@@ -2247,7 +5028,18 @@ window.APP_DATA = {
       "Improving revenue streams through subscriptions.",
       "Enhancing economies of scope."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "community-based relationship",
+       "علاقة قائمة على المجتمع"
+      ],
+      [
+       "clients interact",
+       "العملاء يتفاعلوا"
+      ]
+     ],
+     "explain": "العلاقة المجتمعية بتخلي العملاء يتفاعلوا ويحلّوا مشاكلهم مع بعض، وده بيبني ولاء وقيمة مضافة."
     }
    ]
   },
@@ -2266,7 +5058,22 @@ window.APP_DATA = {
       "Depend on traditional methods",
       "Minimize customer engagement"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "grow a small enterprise",
+       "تنمية مشروع صغير"
+      ],
+      [
+       "quality",
+       "الجودة"
+      ],
+      [
+       "demand",
+       "الطلب"
+      ]
+     ],
+     "explain": "بمبلغ زي 40 ألف، أفضل استراتيجية إنك تصرف على الجودة وعلى اللي السوق بيطلبه فعلاً، مش تجرب أفكار عشوائية ولا تمشي على القديم."
     },
     {
      "n": "202",
@@ -2277,7 +5084,22 @@ window.APP_DATA = {
       "Hard worker",
       "Improver"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "analyst",
+       "المحلل"
+      ],
+      [
+       "critical thinker",
+       "مفكر نقدي"
+      ],
+      [
+       "logical",
+       "منطقي"
+      ]
+     ],
+     "explain": "من أنواع الرياديين: النوع اللي بيفكر بشكل نقدي ومنطقي = Analyst (المحلل)."
     },
     {
      "n": "203",
@@ -2288,7 +5110,22 @@ window.APP_DATA = {
       "Improving customer self-service options.",
       "Providing usage-based pricing models."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "newness",
+       "الجِدّة"
+      ],
+      [
+       "value proposition",
+       "عرض القيمة"
+      ],
+      [
+       "innovative",
+       "مبتكر"
+      ]
+     ],
+     "explain": "«الجِدّة» في عرض القيمة معناها منتج أو خدمة جديدة تمامًا، مش تقليل تكلفة ولا تسعير استخدام."
     },
     {
      "n": "204",
@@ -2299,7 +5136,22 @@ window.APP_DATA = {
       "They discourage entrepreneurial activities",
       "They ensure immediate success"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "role models",
+       "القدوة"
+      ],
+      [
+       "feasible",
+       "قابل للتنفيذ"
+      ],
+      [
+       "signals",
+       "إشارات"
+      ]
+     ],
+     "explain": "القدوة بتدّي إشارة إن «الطريق ده ممكن» — لما تشوف حد نجح، بتزيد ثقتك إنك تقدر تبدأ."
     },
     {
      "n": "205",
@@ -2310,7 +5162,22 @@ window.APP_DATA = {
       "Automated online platforms",
       "Storefront channels"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "channel",
+       "قناة التوزيع"
+      ],
+      [
+       "cost-efficient",
+       "الأقل تكلفة"
+      ],
+      [
+       "automated",
+       "مؤتمت"
+      ]
+     ],
+     "explain": "القنوات الإلكترونية المؤتمتة أرخص في الوصول للعملاء لأنها مش محتاجة محل ولا موظف لكل عميل."
     },
     {
      "n": "206",
@@ -2322,7 +5189,22 @@ window.APP_DATA = {
       "Improver"
      ],
      "a": 0,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "jugglers",
+       "المُشعوذ / متعدد المهام"
+      ],
+      [
+       "energetic",
+       "نشيط"
+      ],
+      [
+       "too many employees",
+       "موظفين كتير"
+      ]
+     ],
+     "explain": "من الأنواع: Jugglers — نشيطين ومتحمسين وبيفضّلوا يشتغلوا بمجهودهم الشخصي من غير موظفين كتير."
     },
     {
      "n": "207",
@@ -2333,7 +5215,22 @@ window.APP_DATA = {
       "Fixed-cost focused",
       "Economy of scale-driven"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cost structure",
+       "هيكل التكاليف"
+      ],
+      [
+       "value-driven",
+       "مدفوع بالقيمة"
+      ],
+      [
+       "cost-driven",
+       "مدفوع بالتكلفة"
+      ]
+     ],
+     "explain": "البراندات الفاخرة زي رولكس هيكل تكاليفها «مدفوع بالقيمة»: بتركّز على الجودة والتميّز مش على تقليل التكلفة."
     },
     {
      "n": "208",
@@ -2344,7 +5241,18 @@ window.APP_DATA = {
       "Getting in return what is satisfactory to the entrepreneur",
       "Taking risks"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "entrepreneurship process",
+       "عملية ريادة الأعمال"
+      ],
+      [
+       "creative process",
+       "العملية الإبداعية"
+      ]
+     ],
+     "explain": "العملية الريادية بتبدأ بالعملية الإبداعية: توليد الفكرة، وبعدها التكريس والمخاطرة والتنفيذ."
     },
     {
      "n": "209",
@@ -2355,7 +5263,22 @@ window.APP_DATA = {
       "Electronic sector",
       "Real estate"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "minimal capital",
+       "رأس مال بسيط"
+      ],
+      [
+       "startup",
+       "مشروع ناشئ"
+      ],
+      [
+       "electronic sector",
+       "القطاع الإلكتروني"
+      ]
+     ],
+     "explain": "لبداية برأس مال بسيط، قطاع الخدمات (وأحيانًا الإلكتروني) هو الأنسب لأن مفيش معدات ومخزون كبير."
     },
     {
      "n": "210",
@@ -2366,7 +5289,22 @@ window.APP_DATA = {
       "Use innovation and marketing",
       "Limit market reach"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "product value",
+       "قيمة المنتج"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "marketing",
+       "التسويق"
+      ]
+     ],
+     "explain": "قيمة المنتج بتزيد بالابتكار والتسويق. تقليل الجودة أو تجاهل العميل بيقلّلها."
     },
     {
      "n": "211",
@@ -2377,7 +5315,22 @@ window.APP_DATA = {
       "Real estate agency",
       "Restaurant"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ],
+      [
+       "bakery",
+       "مخبز"
+      ],
+      [
+       "restaurant",
+       "مطعم"
+      ]
+     ],
+     "explain": "المطعم خدمة (بيقدّم تجربة وخدمة). المخبز والمصنع إنتاج سلع، فبيتحسبوا قطاع صناعي/إنتاجي."
     },
     {
      "n": "212",
@@ -2388,7 +5341,22 @@ window.APP_DATA = {
       "Dedication and hard work",
       "Ignoring risks"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "dedication",
+       "التكريس / الالتزام"
+      ],
+      [
+       "hard work",
+       "العمل الجاد"
+      ],
+      [
+       "turn an idea into a product",
+       "تحويل الفكرة لمنتج"
+      ]
+     ],
+     "explain": "عشان تحوّل الفكرة لمنتج فعلي، أهم خطوة هي التكريس والعمل الجاد. التسويق بعد ما يكون فيه منتج."
     },
     {
      "n": "213",
@@ -2399,7 +5367,18 @@ window.APP_DATA = {
       "Service",
       "Wholesale"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "online order platform",
+       "منصة طلبات أونلاين"
+      ],
+      [
+       "service",
+       "خدمة"
+      ]
+     ],
+     "explain": "منصة الطلبات أونلاين بتقدّم خدمة (توصيل/وساطة) مش سلعة، فبتتحسب في قطاع الخدمات."
     },
     {
      "n": "214",
@@ -2410,7 +5389,18 @@ window.APP_DATA = {
       "It ensures immediate success",
       "It makes entrepreneurs risk-averse"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cognitive adaptability",
+       "المرونة الذهنية"
+      ],
+      [
+       "new situations",
+       "مواقف جديدة"
+      ]
+     ],
+     "explain": "المرونة الذهنية بتخليك تتأقلم بسرعة مع المواقف الجديدة، وده اللي بيساعد الريادي في سوق متغير."
     },
     {
      "n": "215",
@@ -2421,7 +5411,22 @@ window.APP_DATA = {
       "Physical support from a dedicated team.",
       "Direct co-creation with customers."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "automated services",
+       "خدمات مؤتمتة"
+      ],
+      [
+       "self-service",
+       "خدمة ذاتية"
+      ],
+      [
+       "personalized suggestions",
+       "اقتراحات مخصصة"
+      ]
+     ],
+     "explain": "الخدمة المؤتمتة بتستخدم بيانات العميل تقدّم له اقتراحات مخصصة من غير تدخل بشري. التفاعل غير المباشر ده أسلوب تاني."
     },
     {
      "n": "216",
@@ -2432,7 +5437,22 @@ window.APP_DATA = {
       "To reduce the need for market research",
       "To ensure short-term gains"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "reflection tasks",
+       "مهام التأمل"
+      ],
+      [
+       "understanding",
+       "الفهم"
+      ],
+      [
+       "feelings",
+       "المشاعر"
+      ]
+     ],
+     "explain": "مهام التأمل بتخليك تفكر في فهمك ومشاعرك تجاه المشكلة، وده بيدّي عمق للتفكير الريادي."
     },
     {
      "n": "217",
@@ -2443,7 +5463,22 @@ window.APP_DATA = {
       "Their openness to life.",
       "all of the above"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "immersion",
+       "الانغماس"
+      ],
+      [
+       "environment",
+       "البيئة"
+      ],
+      [
+       "openness to life",
+       "الانفتاح على الحياة"
+      ]
+     ],
+     "explain": "الإلهام بييجي من الانغماس الكامل: البيئة اللي حواليك + تفاعلك مع الناس + انفتاحك على الحياة. التلاتة مع بعض."
     },
     {
      "n": "218",
@@ -2454,7 +5489,18 @@ window.APP_DATA = {
       "No segmentation strategy.",
       "Serving multiple unrelated customer groups."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "niche market",
+       "سوق متخصص (نيش)"
+      ],
+      [
+       "specialized needs",
+       "احتياجات متخصصة"
+      ]
+     ],
+     "explain": "النيش بيخدم احتياجات متخصصة لشريحة صغيرة محددة، مش سوق واسع من غير تقسيم."
     },
     {
      "n": "219",
@@ -2466,7 +5512,22 @@ window.APP_DATA = {
       "Human resources"
      ],
      "a": 2,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "resources",
+       "الموارد"
+      ],
+      [
+       "physical resources",
+       "موارد مادية"
+      ],
+      [
+       "intellectual resources",
+       "موارد فكرية"
+      ]
+     ],
+     "explain": "السؤال بالنفي: موارد الـCanvas هي مادية وفكرية وبشرية ومالية. «الموارد البيئية» مش من الأنواع المذكورة."
     },
     {
      "n": "220",
@@ -2477,7 +5538,22 @@ window.APP_DATA = {
       "Institution",
       "None of the above"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "entrepreneurial enterprise",
+       "مشروع ريادي"
+      ],
+      [
+       "creative products",
+       "منتجات مبتكرة"
+      ],
+      [
+       "institution",
+       "مؤسسة"
+      ]
+     ],
+     "explain": "لما تحوّل مشكلة لحل مبتكر، اللي بتعمله اسمه مشروع ريادي بيستفيد منه انت والناس."
     },
     {
      "n": "221",
@@ -2488,7 +5564,18 @@ window.APP_DATA = {
       "What strategy can I use to solve this problem?",
       "How do I feel about this problem?"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "comprehension questions",
+       "أسئلة الفهم"
+      ],
+      [
+       "reflection",
+       "تأمل"
+      ]
+     ],
+     "explain": "أسئلة الفهم بتسأل «المشكلة دي إيه بالظبط؟». أسئلة «إزاي حليت مشكلة شبهها» اسمها أسئلة ربط، و«إزاي أحلها» اسمها أسئلة استراتيجية."
     },
     {
      "n": "222",
@@ -2499,7 +5586,22 @@ window.APP_DATA = {
       "restricted",
       "partitioned"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "integrated process",
+       "عملية متكاملة"
+      ],
+      [
+       "time and effort",
+       "الوقت والمجهود"
+      ],
+      [
+       "risks",
+       "مخاطر"
+      ]
+     ],
+     "explain": "الريادة عملية متكاملة: وقت ومجهود + مخاطرة مالية ومادية واجتماعية، مش خطوة منفصلة."
     },
     {
      "n": "223",
@@ -2510,7 +5612,22 @@ window.APP_DATA = {
       "Advertising",
       "Usage fees"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "licensing",
+       "الترخيص"
+      ],
+      [
+       "intellectual property",
+       "الملكية الفكرية"
+      ],
+      [
+       "subscription",
+       "اشتراك"
+      ]
+     ],
+     "explain": "الترخيص = بتسمح لحد يستخدم ملكيتك الفكرية مقابل فلوس. الاشتراك والاستخدام بيدّوا حق استخدام منتج/خدمة."
     },
     {
      "n": "224",
@@ -2521,7 +5638,23 @@ window.APP_DATA = {
       "Small enterprises always succeed",
       "Large enterprises do not face competition"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "employees",
+       "موظفين"
+      ],
+      [
+       "capital",
+       "رأس مال"
+      ],
+      [
+       "enterprise size",
+       "حجم المشروع"
+      ]
+     ],
+     "explain": "الفرق بين الصغير والكبير: عدد الموظفين ورأس المال. النجاح والإبداع مش مرتبطين بالحجم.",
+     "dup": "160"
     },
     {
      "n": "225",
@@ -2532,7 +5665,22 @@ window.APP_DATA = {
       "Further subdivisions within existing customer segments.",
       "Multi-sided platforms serving independent customer groups."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "segmented customer base",
+       "قاعدة عملاء مقسّمة"
+      ],
+      [
+       "subdivisions",
+       "تقسيمات فرعية"
+      ],
+      [
+       "multi-sided platform",
+       "منصة متعددة الأطراف"
+      ]
+     ],
+     "explain": "السوق المقسّم (Segmented) معناه شرائح مختلفة شوية في الاحتياجات، وكل شريحة ليها عرض. مش عملاء متطابقين ولا منصة."
     },
     {
      "n": "226",
@@ -2543,7 +5691,19 @@ window.APP_DATA = {
       "Ignoring competitor analysis",
       "Avoiding any form of data collection"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "preparation stage",
+       "مرحلة الإعداد"
+      ],
+      [
+       "gathering and analyzing",
+       "جمع وتحليل"
+      ]
+     ],
+     "explain": "مرحلة الإعداد = تجميع المعلومات وتحليلها قبل توليد الحلول. القفز للتنفيذ من غير معلومات بيطلع عشوائي.",
+     "dup": "153"
     },
     {
      "n": "227",
@@ -2554,7 +5714,19 @@ window.APP_DATA = {
       "Tech businesses are risk-free",
       "Restaurants don't require market analysis"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market changes",
+       "تغيرات السوق"
+      ],
+      [
+       "evolving markets",
+       "أسواق متغيرة"
+      ]
+     ],
+     "explain": "سوق التكنولوجيا أسرع تغيّرًا من المطاعم، فالمخاطرة والتقادم أعلى. المطعم سوقه أهدى.",
+     "dup": "154"
     },
     {
      "n": "228",
@@ -2565,7 +5737,18 @@ window.APP_DATA = {
       "Multi-sided platform",
       "Diversified"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "multi-sided platform",
+       "منصة متعددة الأطراف"
+      ],
+      [
+       "mutually dependent",
+       "متعادلين / محتاجين لبعض"
+      ]
+     ],
+     "explain": "المنصة متعددة الأطراف بتخدم مجموعتين محتاجين لبعض (زي تطبيق توصيل: سائقين وعملاء)، وكل واحدة بتزوّد قيمة للتانية."
     },
     {
      "n": "229",
@@ -2576,7 +5759,22 @@ window.APP_DATA = {
       "Creativity",
       "strategic plan"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "dedication",
+       "التكريس"
+      ],
+      [
+       "essence",
+       "الجوهر"
+      ],
+      [
+       "taking risks",
+       "تحمّل المخاطرة"
+      ]
+     ],
+     "explain": "حسب المحاضرة، جوهر عملية الريادي هو التكريس (Dedication): تبذل الوقت والمجهود كله لتحويل الفكرة لمنتج."
     },
     {
      "n": "230",
@@ -2587,7 +5785,22 @@ window.APP_DATA = {
       "Improving customer satisfaction through automation.",
       "Enhancing service quality through personalization."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "economies of scale",
+       "اقتصاديات الحجم"
+      ],
+      [
+       "per-unit cost",
+       "تكلفة الوحدة"
+      ],
+      [
+       "production volume",
+       "حجم الإنتاج"
+      ]
+     ],
+     "explain": "اقتصاديات الحجم: كل ما تنتج أكتر، تكلفة الوحدة تقل، لأن التكاليف الثابتة بتتوزّع على كمية أكبر."
     },
     {
      "n": "231",
@@ -2598,7 +5811,22 @@ window.APP_DATA = {
       "Creativity",
       "strategic plan"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "creativity",
+       "الإبداع"
+      ],
+      [
+       "unique value",
+       "قيمة فريدة"
+      ],
+      [
+       "six steps",
+       "ست خطوات"
+      ]
+     ],
+     "explain": "إنك تعمل فكرة جديدة تمامًا بقيمة فريدة لك وللمستخدمين = الإبداع، وهو أول خطوة في العملية الستة."
     },
     {
      "n": "232",
@@ -2609,7 +5837,22 @@ window.APP_DATA = {
       "Variable cost",
       "Overhead cost"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "variable cost",
+       "تكلفة متغيرة"
+      ],
+      [
+       "fixed cost",
+       "تكلفة ثابتة"
+      ],
+      [
+       "overhead",
+       "مصروفات عامة"
+      ]
+     ],
+     "explain": "التكلفة المتغيرة بتتغير مع كمية الإنتاج (خامات، تغليف). الثابتة زي الإيجار مش بتتغير."
     },
     {
      "n": "233",
@@ -2620,7 +5863,19 @@ window.APP_DATA = {
       "To identify the best time to quit",
       "To avoid competition entirely"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "competitor strategy",
+       "استراتيجية المنافس"
+      ],
+      [
+       "differentiation",
+       "التميّز"
+      ]
+     ],
+     "explain": "تحليل استراتيجية المنافس هدفه تلاقي فرصة تميّز وتحسين، مش تقليد أعمى.",
+     "dup": "171"
     },
     {
      "n": "234",
@@ -2631,7 +5886,19 @@ window.APP_DATA = {
       "High-cost industrial",
       "National wholesale"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "underserved community",
+       "مجتمع محتاج"
+      ],
+      [
+       "small service business",
+       "مشروع خدمي صغير"
+      ]
+     ],
+     "explain": "المشروع الخدمي الصغير هو الأنسب لخدمة مجتمع محروم، لأن تكلفته أقل ومرونته أعلى.",
+     "dup": "199"
     },
     {
      "n": "235",
@@ -2642,7 +5909,19 @@ window.APP_DATA = {
       "Service",
       "Real estate"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "limited resources",
+       "موارد محدودة"
+      ],
+      [
+       "feasible",
+       "قابل للتنفيذ"
+      ]
+     ],
+     "explain": "مع موارد محدودة، قطاع الخدمات هو الأنسب لأن الاستثمار المبدئي فيه أقل بكتير.",
+     "dup": "173"
     },
     {
      "n": "236",
@@ -2653,7 +5932,19 @@ window.APP_DATA = {
       "Enhances community trust",
       "Restricts growth"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "social responsibility",
+       "المسؤولية الاجتماعية"
+      ],
+      [
+       "community trust",
+       "ثقة المجتمع"
+      ]
+     ],
+     "explain": "المسؤولية الاجتماعية بتبني ثقة المجتمع في المشروع، وده بيدعم النمو على المدى الطويل.",
+     "dup": "73"
     },
     {
      "n": "237",
@@ -2664,7 +5955,19 @@ window.APP_DATA = {
       "High-tech industry",
       "Wholesale"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "community-oriented business",
+       "مشروع موجّه للمجتمع"
+      ],
+      [
+       "social need",
+       "حاجة اجتماعية"
+      ]
+     ],
+     "explain": "المشروع المجتمعي بيشتغل في خدمات بتلبّي احتياج اجتماعي حقيقي، مش رفاهية أو تكنولوجيا.",
+     "dup": "174"
     },
     {
      "n": "238",
@@ -2675,7 +5978,19 @@ window.APP_DATA = {
       "Industrial lacks creativity",
       "Service lacks growth"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ],
+      [
+       "investment",
+       "الاستثمار"
+      ]
+     ],
+     "explain": "الريادي بيفضّل الخدمات لأن الاستثمار المطلوب أقل، فيقدر يبدأ أسرع بمخاطرة أقل.",
+     "dup": "110"
     },
     {
      "n": "239",
@@ -2686,7 +6001,19 @@ window.APP_DATA = {
       "Community service",
       "Real estate"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "job creation",
+       "خلق فرص عمل"
+      ],
+      [
+       "community service",
+       "خدمة المجتمع"
+      ]
+     ],
+     "explain": "حسب المحاضرة، خدمة المجتمع هي الأعلى تأثيرًا في خلق فرص العمل.",
+     "dup": "99"
     },
     {
      "n": "240",
@@ -2697,7 +6024,19 @@ window.APP_DATA = {
       "Sustained growth and impact",
       "Increased dependence"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "electronic business",
+       "الأعمال الإلكترونية"
+      ],
+      [
+       "sustained growth",
+       "نمو مستمر"
+      ]
+     ],
+     "explain": "الأعمال الإلكترونية بتحقق نمو مستمر وتأثير برأس مال بسيط، لأن التكلفة الأساسية غير مادية.",
+     "dup": "111"
     },
     {
      "n": "241",
@@ -2708,7 +6047,19 @@ window.APP_DATA = {
       "Allows growth with minimal investment",
       "Limited market impact"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "electronic entrepreneurship",
+       "الريادة الإلكترونية"
+      ],
+      [
+       "minimal investment",
+       "استثمار بسيط"
+      ]
+     ],
+     "explain": "الريادة الإلكترونية بتسمح بالنمو باستثمار بسيط، لأن البداية موقع أو حساب مش محل ومخزون.",
+     "dup": "70"
     },
     {
      "n": "242",
@@ -2719,7 +6070,23 @@ window.APP_DATA = {
       "Depend on traditional methods",
       "Minimize customer engagement"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "small enterprise",
+       "مشروع صغير"
+      ],
+      [
+       "quality",
+       "الجودة"
+      ],
+      [
+       "demand",
+       "الطلب"
+      ]
+     ],
+     "explain": "بمبلغ زي 40 ألف، الأفضل تصرف على الجودة والطلب الحقيقي في السوق، مش تجرب أفكار عشوائية.",
+     "dup": "201"
     },
     {
      "n": "243",
@@ -2730,7 +6097,18 @@ window.APP_DATA = {
       "It has no impact on entrepreneurial intentions",
       "It makes entrepreneurs overconfident"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial self-efficacy",
+       "الثقة الذاتية الريادية"
+      ],
+      [
+       "confidence",
+       "الثقة"
+      ]
+     ],
+     "explain": "الثقة الذاتية الريادية بترفع ثقتك إنك تقدر تنفّذ، فبتزوّد احتمالية إنك تبدأ فعلاً."
     },
     {
      "n": "244",
@@ -2741,7 +6119,22 @@ window.APP_DATA = {
       "Creativity",
       "strategic plan"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "dedication",
+       "التكريس"
+      ],
+      [
+       "transform",
+       "تحويل"
+      ],
+      [
+       "original idea",
+       "فكرة أصلية"
+      ]
+     ],
+     "explain": "بذل الوقت والمجهود كله لتحويل الفكرة الأصلية لمنتج = Dedication (التكريس)."
     },
     {
      "n": "245",
@@ -2752,7 +6145,22 @@ window.APP_DATA = {
       "contribution to the welfare of the community",
       "disregard of profit"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "welfare of the community",
+       "رفاهية المجتمع"
+      ],
+      [
+       "disregard of profit",
+       "تجاهل الربح"
+      ],
+      [
+       "independence",
+       "الاستقلالية"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادي بيسعى للاستقلالية وخلق فرص عمل والإسهام في المجتمع. تجاهل الربح مش صفة، لأن الربح شرط استمرار المشروع."
     },
     {
      "n": "246",
@@ -2763,7 +6171,19 @@ window.APP_DATA = {
       "Industrial manufacturing",
       "High-end services"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "societal impact",
+       "أثر اجتماعي"
+      ],
+      [
+       "community service",
+       "خدمة المجتمع"
+      ]
+     ],
+     "explain": "لو عايز أثر اجتماعي، خدمة المجتمع هي القطاع الأقرب لحل مشاكل الناس.",
+     "dup": "192"
     },
     {
      "n": "247",
@@ -2774,7 +6194,19 @@ window.APP_DATA = {
       "No competition",
       "Easy access to unlimited resources"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cash flow",
+       "التدفق النقدي"
+      ],
+      [
+       "sales fluctuations",
+       "تقلبات المبيعات"
+      ]
+     ],
+     "explain": "أكبر مشكلة للمشروعات الصغيرة إن الكاش والمبيعات متقلبين، فبتقع في أزمات سيولة.",
+     "dup": "156"
     },
     {
      "n": "248",
@@ -2785,7 +6217,22 @@ window.APP_DATA = {
       "Copying competitors directly",
       "Ignoring team input"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "brainstorming",
+       "العصف الذهني"
+      ],
+      [
+       "open-minded",
+       "بعقل متفتح"
+      ],
+      [
+       "creative ideas",
+       "أفكار إبداعية"
+      ]
+     ],
+     "explain": "العصف الذهني الجماعي بعقل متفتح هو الأنسب لتوليد أفكار إبداعية، مش تقليد المنافسين."
     },
     {
      "n": "249",
@@ -2796,7 +6243,22 @@ window.APP_DATA = {
       "Customer payment preferences",
       "Outsourcing activities"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "revenue stream",
+       "مصدر الإيراد"
+      ],
+      [
+       "payment preferences",
+       "تفضيلات الدفع"
+      ],
+      [
+       "cost-driven",
+       "مدفوع بالتكلفة"
+      ]
+     ],
+     "explain": "شكل الإيراد بيتحدد بحسب إزاي العميل بيحب يدفع (اشتراك، استخدام، بيع مباشر). تحليل التكلفة مش هو اللي يحدده."
     },
     {
      "n": "250",
@@ -2807,7 +6269,18 @@ window.APP_DATA = {
       "Maintaining subscription services.",
       "Automating customer interactions."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "brokerage fees",
+       "عمولة الوساطة"
+      ],
+      [
+       "intermediaries",
+       "وسطاء"
+      ]
+     ],
+     "explain": "الشركات اللي بتكسب بعمولة بتشتغل وسيط بين طرفين (بايع وشاري) وبتاخد نسبة على كل صفقة."
     }
    ]
   },
@@ -2826,7 +6299,22 @@ window.APP_DATA = {
       "Automated services",
       "Diversified customer bases"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "premium branding",
+       "علامة تجارية فاخرة"
+      ],
+      [
+       "value-driven",
+       "مدفوع بالقيمة"
+      ],
+      [
+       "cost-driven",
+       "مدفوع بالتكلفة"
+      ]
+     ],
+     "explain": "البراند الفاخر بيعتمد على القيمة (جودة، تميّز، مكانة) مش على تقليل التكلفة، فهيكل تكاليفه Value-driven."
     },
     {
      "n": "252",
@@ -2837,7 +6325,18 @@ window.APP_DATA = {
       "By relying on external funding for new ventures",
       "By following a strict business plan"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "bricolage",
+       "الترقيع الإبداعي"
+      ],
+      [
+       "resource recombination",
+       "إعادة دمج الموارد"
+      ]
+     ],
+     "explain": "Bricolage بيساعدك تعمل فرص جديدة بإعادة دمج الموارد اللي في إيدك بطرق مختلفة، بدل ما تستنى موارد جديدة."
     },
     {
      "n": "253",
@@ -2848,7 +6347,22 @@ window.APP_DATA = {
       "They discourage entrepreneurial activities",
       "They ensure immediate success"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "professional-support networks",
+       "شبكات الدعم المهني"
+      ],
+      [
+       "counsel",
+       "مشورة"
+      ],
+      [
+       "new venture",
+       "مشروع جديد"
+      ]
+     ],
+     "explain": "شبكات الدعم المهني (محاسبين، مستشارين، حاضنات) بتدّيك مشورة ومساندة وانت بتأسّس المشروع."
     },
     {
      "n": "254",
@@ -2859,7 +6373,22 @@ window.APP_DATA = {
       "low economic growth rate",
       "development of a national economy"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "national economy",
+       "الاقتصاد القومي"
+      ],
+      [
+       "national income",
+       "الدخل القومي"
+      ],
+      [
+       "economic growth rate",
+       "معدل النمو الاقتصادي"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادة بتوفّر وظائف وترفع الدخل القومي وتنمّي الاقتصاد. «معدل نمو اقتصادي منخفض» نتيجة سلبية مش فايدة."
     },
     {
      "n": "255",
@@ -2870,7 +6399,22 @@ window.APP_DATA = {
       "increasing the spread of poverty",
       "improve living conditions"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "self-employment",
+       "العمل الحر"
+      ],
+      [
+       "absorb new entrants",
+       "استيعاب الداخلين الجدد لسوق العمل"
+      ],
+      [
+       "poverty",
+       "الفقر"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الريادة بتنشر فكرة العمل الحر وبتستوعب الداخلين الجدد للسوق وبتحدّن ظروف المعيشة. «زيادة انتشار الفقر» عكس ده."
     },
     {
      "n": "256",
@@ -2881,7 +6425,22 @@ window.APP_DATA = {
       "It increases the number of employees",
       "It focuses solely on product design"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial planning",
+       "التخطيط المالي"
+      ],
+      [
+       "sustainable",
+       "مستدام"
+      ],
+      [
+       "tracking expenses",
+       "متابعة المصروفات"
+      ]
+     ],
+     "explain": "التخطيط المالي بيخلي المشروع مستدام لأنه بيمتابع المصروفات والإيرادات، فبيمنع أزمة كاش مفاجئة."
     },
     {
      "n": "257",
@@ -2892,7 +6451,22 @@ window.APP_DATA = {
       "By the time it takes to break even",
       "By how much it costs to manufacture"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "product launch",
+       "إطلاق منتج"
+      ],
+      [
+       "sales figures",
+       "أرقام المبيعات"
+      ],
+      [
+       "customer feedback",
+       "رأي العملاء"
+      ]
+     ],
+     "explain": "نجاح المنتج بيتقاس بالمبيعات الفعلية ورأي العملاء. عدد الموظفين وتكلفة التصنيع مش مقياس نجاح."
     },
     {
      "n": "258",
@@ -2903,7 +6477,22 @@ window.APP_DATA = {
       "Leader",
       "Employée"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "entrepreneur",
+       "الريادي"
+      ],
+      [
+       "establish",
+       "يؤسّس"
+      ],
+      [
+       "profit and growth",
+       "الربح والنمو"
+      ]
+     ],
+     "explain": "التعريف: اللي بيبدأ من لا شيء ويؤسّس مشروع ويديره بمهنية وياخد المخاطرة بهدف الربح والنمو = الريادي."
     },
     {
      "n": "259",
@@ -2914,7 +6503,22 @@ window.APP_DATA = {
       "He is a person who initiates an enterprise based on a creative and new idea",
       "Taking a high risk with no guarantee"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "businessman",
+       "رجل الأعمال"
+      ],
+      [
+       "profit",
+       "الربح"
+      ],
+      [
+       "initiate",
+       "يبدأ / يؤسّس"
+      ]
+     ],
+     "explain": "الصح: رجل الأعمال بيسعى للربح. مش كل رجل أعمال ريادي، والتعريف الإبداعي والمخاطرة العالية دي صفات الريادي."
     },
     {
      "n": "260",
@@ -2925,7 +6529,22 @@ window.APP_DATA = {
       "added value",
       "all of the above"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "added value",
+       "القيمة المضافة"
+      ],
+      [
+       "degree of risk",
+       "درجة المخاطرة"
+      ],
+      [
+       "idea of the enterprise",
+       "فكرة المشروع"
+      ]
+     ],
+     "explain": "الفروق بين الريادة والمشروع الصغير في تلات حاجات: درجة المخاطرة وفكرة المشروع والقيمة المضافة. فالإجابة «كل ما سبق»."
     },
     {
      "n": "261",
@@ -2936,7 +6555,22 @@ window.APP_DATA = {
       "reasonable income",
       "minor impact on society"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "copy & rip",
+       "نسخ وتقليد"
+      ],
+      [
+       "added value",
+       "قيمة مضافة"
+      ],
+      [
+       "minor impact",
+       "تأثير محدود"
+      ]
+     ],
+     "explain": "السؤال بالنفي: مشروع صاحب المشروع الصغير فكرته «نسخ وتقليد»، ودخله معقول، وتأثيره على المجتمع محدود. «قيمة مضافة عالية جدًا» مش صفة فيه."
     },
     {
      "n": "262",
@@ -2947,7 +6581,22 @@ window.APP_DATA = {
       "reasonable income",
       "minor impact on society"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "risk",
+       "مخاطرة"
+      ],
+      [
+       "execution",
+       "التنفيذ"
+      ],
+      [
+       "added value",
+       "قيمة مضافة"
+      ]
+     ],
+     "explain": "مشروع الريادي بيتميز بمخاطرة عالية وتنفيذ قوي وقيمة مضافة كبيرة. «Copy & Rip» صفة المشروع الصغير."
     },
     {
      "n": "263",
@@ -2958,7 +6607,18 @@ window.APP_DATA = {
       "They reduce the need for market research",
       "They ensure immediate success"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial intentions",
+       "النوايا الريادية"
+      ],
+      [
+       "motivational factors",
+       "العوامل المحفزة"
+      ]
+     ],
+     "explain": "النوايا الريادية بتجمع العوامل المحفزة اللي بتدفع السلوك الريادي (دافع، ثقة، فرصة)."
     },
     {
      "n": "264",
@@ -2969,7 +6629,22 @@ window.APP_DATA = {
       "Ignore the financial projections",
       "Look only at the executive summary"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "critique",
+       "نقد / مراجعة"
+      ],
+      [
+       "business plan",
+       "خطة العمل"
+      ],
+      [
+       "strengths and weaknesses",
+       "القوة والضعف"
+      ]
+     ],
+     "explain": "نقد الخطة الصح إنك تحلل كل قسم لوحده: قوته وضعفه وإيه اللي يتحسّن، مش تقرأ قسم واحد بس."
     },
     {
      "n": "265",
@@ -2980,7 +6655,22 @@ window.APP_DATA = {
       "simple competitive advantage",
       "Thousands of jobs are created"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "competitive advantage",
+       "ميزة تنافسية"
+      ],
+      [
+       "innovative ideas",
+       "أفكار مبتكرة"
+      ],
+      [
+       "wealth",
+       "ثروة"
+      ]
+     ],
+     "explain": "السؤال بالنفي: المشروع الريادي بيبني ثروة في مدة قصيرة نسبيًا وبأفكار مبتكرة وبيخلق وظائف. ميزته التنافسية مش «بسيطة»، دي قوية ومختلفة."
     },
     {
      "n": "266",
@@ -2991,7 +6681,22 @@ window.APP_DATA = {
       "Careem",
       "Google"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "entrepreneurial enterprise",
+       "مشروع ريادي"
+      ],
+      [
+       "pharmacy",
+       "صيدلية"
+      ],
+      [
+       "Careem",
+       "كريم"
+      ]
+     ],
+     "explain": "السؤال بالنفي: فيسبوك وكريم وجوجل مشاريع ريادية عالمية، أما الصيدلية فمشروع صغير تقليدي."
     },
     {
      "n": "267",
@@ -3002,7 +6707,22 @@ window.APP_DATA = {
       "Small Enterprises",
       "none of the above"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "creativity",
+       "الإبداع"
+      ],
+      [
+       "new method",
+       "طريقة جديدة"
+      ],
+      [
+       "device",
+       "جهاز"
+      ]
+     ],
+     "explain": "القدرة على إنشاء حاجة جديدة (طريقة حل مشكلة، شكل فني، جهاز) = الإبداع (Creativity)."
     },
     {
      "n": "268",
@@ -3013,7 +6733,22 @@ window.APP_DATA = {
       "dependance",
       "Persistence"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "curiosity",
+       "الفضول"
+      ],
+      [
+       "persistence",
+       "المثابرة"
+      ],
+      [
+       "dependance",
+       "الاعتماد على الغير"
+      ]
+     ],
+     "explain": "السؤال بالنفي: صفات الريادي فضول ومخاطرة ومثابرة. الاعتماد على الغير (Dependance) عكس الاستقلالية اللي هي أساس الريادة."
     },
     {
      "n": "269",
@@ -3024,7 +6759,18 @@ window.APP_DATA = {
       "It has no impact on entrepreneurial success",
       "It makes entrepreneurs risk-averse"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial alertness",
+       "اليقظة الريادية"
+      ],
+      [
+       "notice and act",
+       "تلاحظ وتتحرك"
+      ]
+     ],
+     "explain": "اليقظة الريادية بترفع قدرتك تلاحظ الفرصة وتتحرك ناحيتها قبل غيرك."
     },
     {
      "n": "270",
@@ -3035,7 +6781,22 @@ window.APP_DATA = {
       "By avoiding risks and focusing on stable markets",
       "By relying solely on market research for decision making"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "effectuation",
+       "المنهج الاستثماري"
+      ],
+      [
+       "available means",
+       "الوسائل المتاحة"
+      ],
+      [
+       "emerge",
+       "تظهر مع الوقت"
+      ]
+     ],
+     "explain": "Effectuation: ابدأ بالوسائل اللي في إيدك وسيب الأهداف تتشكل مع الطريق، وده بيدي مرونة أكتر في سوق متغير."
     },
     {
      "n": "271",
@@ -3046,7 +6807,22 @@ window.APP_DATA = {
       "flexibility",
       "Originality"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "flexibility",
+       "المرونة"
+      ],
+      [
+       "stiffness",
+       "الجمود"
+      ],
+      [
+       "originality",
+       "الأصالة"
+      ]
+     ],
+     "explain": "تغيير طريقة تفكيرك والتنقل بين أساليب مختلفة من غير ما تتقفل على طريقة واحدة = المرونة."
     },
     {
      "n": "272",
@@ -3057,7 +6833,22 @@ window.APP_DATA = {
       "firmness",
       "Sensitivity to Problems"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "intellectual fluency",
+       "الطلاقة الفكرية"
+      ],
+      [
+       "sensitivity to problems",
+       "الحساسية للمشاكل"
+      ],
+      [
+       "firmness",
+       "الصلابة / الثبات"
+      ]
+     ],
+     "explain": "السؤال بالنفي: مكوّنات الإبداع مرونة وطلاقة فكرية وحساسية للمشاكل. «الصلابة» عكس المرونة، فمش من المكونات."
     },
     {
      "n": "273",
@@ -3068,7 +6859,22 @@ window.APP_DATA = {
       "Originality",
       "Sensitivity to Problems"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "intellectual fluency",
+       "الطلاقة الفكرية"
+      ],
+      [
+       "ideas",
+       "أفكار"
+      ],
+      [
+       "time period",
+       "فترة زمنية"
+      ]
+     ],
+     "explain": "الطلاقة الفكرية = عدد الأفكار اللي تقدر تطلّعها في وقت محدد. الكمية هنا هي المقياس."
     },
     {
      "n": "274",
@@ -3079,7 +6885,22 @@ window.APP_DATA = {
       "Challenges",
       "Community Service"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "benefits",
+       "فوائد"
+      ],
+      [
+       "financial gains",
+       "مكاسب مالية"
+      ],
+      [
+       "in security",
+       "عدم الأمان"
+      ]
+     ],
+     "explain": "السؤال بالنفي: فوائد المشروع الريادي مكاسب مالية وتحديات وخدمة مجتمع. «عدم الأمان» عيب مش فايدة."
     },
     {
      "n": "275",
@@ -3090,7 +6911,18 @@ window.APP_DATA = {
       "By not planning at all",
       "By increasing the prices"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "competitive market",
+       "سوق تنافسي"
+      ],
+      [
+       "unique value proposition",
+       "عرض قيمة فريد"
+      ]
+     ],
+     "explain": "في سوق تنافسي، نجاح المشروع بيتوقف على بحث السوق ومعرفة لو عنده قيمة مختلفة عن المنافسين."
     },
     {
      "n": "276",
@@ -3101,7 +6933,22 @@ window.APP_DATA = {
       "Set up the company's logo and branding first",
       "Hire developers immediately"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market research",
+       "بحث السوق"
+      ],
+      [
+       "customer needs",
+       "احتياجات العملاء"
+      ],
+      [
+       "demand",
+       "الطلب"
+      ]
+     ],
+     "explain": "أول خطوة قبل خطة التطبيق: بحث السوق تعرف احتياج العميل والطلب. البناء واللوجو والتوظيف بييجوا بعد كده."
     },
     {
      "n": "277",
@@ -3112,7 +6959,22 @@ window.APP_DATA = {
       "Competition",
       "Laws & Regulations"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "problems",
+       "مشاكل"
+      ],
+      [
+       "sales fluctuations",
+       "تقلبات المبيعات"
+      ],
+      [
+       "laws and regulations",
+       "قوانين ولوائح"
+      ]
+     ],
+     "explain": "السؤال بالنفي: مشاكل المشروع الريادي تقلبات المبيعات والمنافسة والقوانين. «مسؤوليات قليلة» مش مشكلة، بالعكس المسؤوليات فيه عالية."
     },
     {
      "n": "278",
@@ -3124,7 +6986,22 @@ window.APP_DATA = {
       "Routine task execution"
      ],
      "a": 3,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "entrepreneurial action",
+       "الفعل الريادي"
+      ],
+      [
+       "routine task",
+       "مهمة روتينية"
+      ],
+      [
+       "resource mobilization",
+       "تعبئة الموارد"
+      ]
+     ],
+     "explain": "السؤال بالنفي: الفعل الريادي تعرّف فرصة وتعبئة موارد وإدارة مخاطرة. تنفيذ المهام الروتينية هو عكس الريادة."
     },
     {
      "n": "279",
@@ -3135,7 +7012,22 @@ window.APP_DATA = {
       "Avoid digital marketing",
       "Spend all the budget on TV ads"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "e-commerce",
+       "التجارة الإلكترونية"
+      ],
+      [
+       "digital marketing",
+       "التسويق الرقمي"
+      ],
+      [
+       "channels",
+       "قنوات"
+      ]
+     ],
+     "explain": "استراتيجية التجارة الإلكترونية الكويسة بتمزج الرقمي مع غيره للوصول للسوق المستهدف، مش تعتمد على قناة واحدة."
     },
     {
      "n": "280",
@@ -3146,7 +7038,22 @@ window.APP_DATA = {
       "Reducing business risks",
       "Following established business practices"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "exploit",
+       "يستغل / يستفيد من"
+      ],
+      [
+       "opportunities",
+       "الفرص"
+      ],
+      [
+       "existing operations",
+       "العمليات القائمة"
+      ]
+     ],
+     "explain": "الفعل الريادي بيركّز على اكتشاف الفرص الجديدة واستغلالها، مش على الحفاظ على الوضع القائم."
     },
     {
      "n": "281",
@@ -3157,7 +7064,18 @@ window.APP_DATA = {
       "20",
       "10"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "small enterprises",
+       "المشروعات الصغيرة"
+      ],
+      [
+       "employees",
+       "عدد العمال"
+      ]
+     ],
+     "explain": "حسب التعريف في المحاضرة، أقصى عدد عمال للمشروع الصغير 50 عامل."
     },
     {
      "n": "282",
@@ -3168,7 +7086,18 @@ window.APP_DATA = {
       "20",
       "10"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "minimum capital",
+       "أقل رأس مال"
+      ],
+      [
+       "thousand pound",
+       "ألف جنيه"
+      ]
+     ],
+     "explain": "حسب تعريف المحاضرة، أقل رأس مال للمشروع الصغير 50 ألف جنيه."
     },
     {
      "n": "283",
@@ -3179,7 +7108,18 @@ window.APP_DATA = {
       "apathy",
       "resignation"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "economic viability",
+       "الجدوى الاقتصادية"
+      ],
+      [
+       "business opportunity",
+       "فرصة عمل / فرصة استثمارية"
+      ]
+     ],
+     "explain": "قبل ما تختار فكرة، لازم تتأكد من جدواها الاقتصادية: هل هتكسب؟ مش عوامل سلبية زي اللامبالاة والاستسلام."
     },
     {
      "n": "284",
@@ -3190,7 +7130,22 @@ window.APP_DATA = {
       "Razor & Blade model",
       "Franchise model"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "business model canvas",
+       "لوحة نموذج العمل"
+      ],
+      [
+       "one page",
+       "صفحة واحدة"
+      ],
+      [
+       "strategic tool",
+       "أداة استراتيجية"
+      ]
+     ],
+     "explain": "الـCanvas أداة استراتيجية بتحوّل الفكرة لنموذج عمل مبسّط في صفحة واحدة."
     },
     {
      "n": "285",
@@ -3201,7 +7156,18 @@ window.APP_DATA = {
       "Brainstorming",
       "Mind Mapping"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "nine-component model",
+       "نموذج التسع مكونات"
+      ],
+      [
+       "comprehensive overview",
+       "نظرة شاملة"
+      ]
+     ],
+     "explain": "لوحة نموذج العمل (Canvas) بتقسّم الفكرة لتسع مكوّنات: عملاء، قيمة، قنوات، علاقات، إيرادات، موارد، أنشطة، شركاء، تكاليف."
     },
     {
      "n": "286",
@@ -3212,7 +7178,22 @@ window.APP_DATA = {
       "Brainstorming",
       "Mind Mapping"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "brainstorming",
+       "العصف الذهني"
+      ],
+      [
+       "scrutinize",
+       "يفحص بدقة"
+      ],
+      [
+       "group of 6-12",
+       "مجموعة من ٦ لـ١٢"
+      ]
+     ],
+     "explain": "العصف الذهني: مجموعة 6-12 بتولّد أفكار من غير نقد، وبعدها تفحصها وتختار الأفضل."
     },
     {
      "n": "287",
@@ -3223,7 +7204,22 @@ window.APP_DATA = {
       "Ignoring all initial costs",
       "Planning only for one year"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "financial plan",
+       "الخطة المالية"
+      ],
+      [
+       "cash flow",
+       "التدفق النقدي"
+      ],
+      [
+       "realistic",
+       "واقعي"
+      ]
+     ],
+     "explain": "الخطة المالية للشركة الناشئة بتقدّر إيرادات ومصروفات وتدفق نقدي واقعي لـ3-5 سنين، مش وعود نمو غير محدود."
     },
     {
      "n": "288",
@@ -3234,7 +7230,18 @@ window.APP_DATA = {
       "Someone who creates and innovates to seize opportunities",
       "Someone who follows traditional business methods"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "innovate",
+       "يبتكر"
+      ],
+      [
+       "seize opportunities",
+       "اقتناص الفرص"
+      ]
+     ],
+     "explain": "الريادي هو اللي بيبتكر ويخلق ويقتنص الفرص، مش اللي بيهرب من المخاطرة ولا يمشي على الطرق التقليدية."
     },
     {
      "n": "289",
@@ -3245,7 +7252,22 @@ window.APP_DATA = {
       "Avoiding market competition",
       "Maintaining the status quo"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "strategic planning",
+       "التخطيط الاستراتيجي"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "routine management",
+       "إدارة روتينية"
+      ]
+     ],
+     "explain": "الفعل الريادي بيتضمن تخطيط استراتيجي وابتكار، مش إدارة روتينية ولا الحفاظ على الوضع القائم."
     },
     {
      "n": "290",
@@ -3256,7 +7278,22 @@ window.APP_DATA = {
       "Proactiveness",
       "Stability"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "proactiveness",
+       "المبادرة"
+      ],
+      [
+       "risk aversion",
+       "تجنّب المخاطرة"
+      ],
+      [
+       "predictability",
+       "القابلية للتنبؤ"
+      ]
+     ],
+     "explain": "المبادرة (Proactiveness) هي صفة الفعل الريادي: تتحرك قبل ما السوق يفرض عليك."
     },
     {
      "n": "291",
@@ -3267,7 +7304,22 @@ window.APP_DATA = {
       "The number of employees",
       "The cost of packaging"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "nutritional value",
+       "القيمة الغذائية"
+      ],
+      [
+       "customer demand",
+       "طلب العملاء"
+      ],
+      [
+       "food industry",
+       "قطاع الأغذية"
+      ]
+     ],
+     "explain": "في الأغذية الأولوية للقيمة الغذائية وطلب العملاء، مش شكل المنتج ولا تكلفة التغليف."
     },
     {
      "n": "292",
@@ -3278,7 +7330,22 @@ window.APP_DATA = {
       "By sticking only to local suppliers",
       "By maintaining the same pricing strategy across all countries"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "market research",
+       "بحث السوق"
+      ],
+      [
+       "target countries",
+       "الدول المستهدفة"
+      ],
+      [
+       "cultural differences",
+       "الفروق الثقافية"
+      ]
+     ],
+     "explain": "التوسّع الدولي بيبدأ ببحث سوق كامل عن البلد المستهدف: الطلب والمنافسة والثقافة والقوانين."
     },
     {
      "n": "293",
@@ -3289,7 +7356,19 @@ window.APP_DATA = {
       "Innovation and creativity",
       "Expansion of existing businesses"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "creativity",
+       "الإبداع"
+      ]
+     ],
+     "explain": "جوهر الريادة الابتكار والإبداع؛ الربح نتيجة مش الفكرة الأساسية.",
+     "dup": "180"
     },
     {
      "n": "294",
@@ -3300,7 +7379,23 @@ window.APP_DATA = {
       "Long-term gains",
       "Government support"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "create value",
+       "خلق قيمة"
+      ],
+      [
+       "exploiting resources",
+       "استغلال الموارد"
+      ],
+      [
+       "long-term gains",
+       "مكاسب طويلة المدى"
+      ]
+     ],
+     "explain": "حسب المحاضرة، الريادة خلق قيمة باستغلال الموارد، وعنصرها الأساسي المكاسب طويلة المدى.",
+     "dup": "182"
     },
     {
      "n": "295",
@@ -3311,7 +7406,19 @@ window.APP_DATA = {
       "Number of employees",
       "Product prices"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "risk levels",
+       "مستوى المخاطرة"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ]
+     ],
+     "explain": "الفرق الجوهري بين الريادة والمشروع الصغير: مستوى المخاطرة والابتكار.",
+     "dup": "184"
     },
     {
      "n": "296",
@@ -3322,7 +7429,19 @@ window.APP_DATA = {
       "Agricultural sector",
       "Real estate"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "minimal capital",
+       "أقل رأس مال"
+      ],
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ]
+     ],
+     "explain": "قطاع الخدمات هو الأقل احتياجًا لرأس المال، فبيسمح بالبداية السريعة.",
+     "dup": "185"
     },
     {
      "n": "297",
@@ -3333,7 +7452,23 @@ window.APP_DATA = {
       "Financial only",
       "No risk"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "financial risk",
+       "مخاطرة مالية"
+      ],
+      [
+       "social risk",
+       "مخاطرة اجتماعية"
+      ],
+      [
+       "physical risk",
+       "مخاطرة جسدية"
+      ]
+     ],
+     "explain": "المخاطرة في الريادة تلات أنواع: مالية واجتماعية وجسدية، مش مالية بس.",
+     "dup": "187"
     },
     {
      "n": "298",
@@ -3344,7 +7479,19 @@ window.APP_DATA = {
       "It discourages personal investment.",
       "It limits competition in the market."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "unemployment",
+       "البطالة"
+      ],
+      [
+       "job creation",
+       "خلق فرص عمل"
+      ]
+     ],
+     "explain": "الريادة مهمة للمجتمع لأنها بتقلّل البطالة بخلق فرص عمل جديدة.",
+     "dup": "194"
     },
     {
      "n": "299",
@@ -3355,7 +7502,23 @@ window.APP_DATA = {
       "Innovating solutions to social problems",
       "Competing only with local businesses"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "role of entrepreneur",
+       "دور الريادي"
+      ],
+      [
+       "innovating solutions",
+       "ابتكار حلول"
+      ],
+      [
+       "social problems",
+       "مشاكل اجتماعية"
+      ]
+     ],
+     "explain": "دور الريادي إنه يبتكر حلول لمشاكل المجتمع، مش يمشي على النماذج الجاهزة.",
+     "dup": "195"
     },
     {
      "n": "300",
@@ -3366,7 +7529,19 @@ window.APP_DATA = {
       "Eliminating job markets",
       "Reducing national income"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "economic growth",
+       "النمو الاقتصادي"
+      ],
+      [
+       "new technologies",
+       "تكنولوجيا جديدة"
+      ]
+     ],
+     "explain": "الريادة بتنمّي الاقتصاد بإدخال تقنيات وأساليب جديدة ترفع الإنتاجية وتفتح أسواق.",
+     "dup": "196"
     }
    ]
   },
@@ -3385,7 +7560,23 @@ window.APP_DATA = {
       "Limits innovation need",
       "Increases government dependence"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "job creation",
+       "خلق فرص العمل"
+      ],
+      [
+       "poverty",
+       "الفقر"
+      ],
+      [
+       "economic stability",
+       "الاستقرار الاقتصادي"
+      ]
+     ],
+     "explain": "خلق فرص العمل بيقلّل الفقر ويدعم استقرار الاقتصاد، وده اللي بيخلّيه مهم في الريادة.",
+     "dup": "197"
     },
     {
      "n": "302",
@@ -3396,7 +7587,23 @@ window.APP_DATA = {
       "Follows market norms",
       "Easily replicable"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "adds value",
+       "بيضيف قيمة"
+      ],
+      [
+       "risk",
+       "مخاطرة"
+      ],
+      [
+       "replicable",
+       "قابل للتكرار"
+      ]
+     ],
+     "explain": "الفكرة الريادية فيها مخاطرة وبتضيف قيمة جديدة، ومش سهلة التقليد زي الأفكار العادية.",
+     "dup": "198"
     },
     {
      "n": "303",
@@ -3407,7 +7614,19 @@ window.APP_DATA = {
       "Electronic sector",
       "Real estate"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "minimal capital",
+       "رأس مال بسيط"
+      ],
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ]
+     ],
+     "explain": "مع رأس مال بسيط، قطاع الخدمات هو الأنسب لأن الاستثمار المبدئي فيه أقل.",
+     "dup": "209"
     },
     {
      "n": "304",
@@ -3418,7 +7637,23 @@ window.APP_DATA = {
       "Dedication and hard work",
       "Ignoring risks"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "dedication",
+       "التكريس"
+      ],
+      [
+       "hard work",
+       "العمل الجاد"
+      ],
+      [
+       "turn an idea into a product",
+       "تحويل الفكرة لمنتج"
+      ]
+     ],
+     "explain": "تحويل الفكرة لمنتج فعلي محتاج تكريس وعمل جاد. التسويق والتقليد مش هي اللي بيعملوا المنتج.",
+     "dup": "212"
     },
     {
      "n": "305",
@@ -3429,7 +7664,23 @@ window.APP_DATA = {
       "Use innovation and marketing",
       "Limit market reach"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "product value",
+       "قيمة المنتج"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "marketing",
+       "التسويق"
+      ]
+     ],
+     "explain": "قيمة المنتج بتزيد بالابتكار والتسويق، وبتقل بتقليل الجودة أو تجاهل العميل.",
+     "dup": "210"
     },
     {
      "n": "306",
@@ -3440,7 +7691,23 @@ window.APP_DATA = {
       "Real estate agency",
       "Restaurant"
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "service sector",
+       "قطاع الخدمات"
+      ],
+      [
+       "bakery",
+       "مخبز"
+      ],
+      [
+       "factory",
+       "مصنع"
+      ]
+     ],
+     "explain": "المطعم خدمة. المخبز والمصنع إنتاج سلع، فبيتحسبوا قطاع صناعي.",
+     "dup": "211"
     },
     {
      "n": "307",
@@ -3451,7 +7718,19 @@ window.APP_DATA = {
       "Service",
       "Wholesale"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "online order platform",
+       "منصة طلبات أونلاين"
+      ],
+      [
+       "service",
+       "خدمة"
+      ]
+     ],
+     "explain": "منصة الطلبات أونلاين بتقدّم خدمة توصيل/وساطة، فبتقع في قطاع الخدمات.",
+     "dup": "213"
     },
     {
      "n": "308",
@@ -3462,7 +7741,23 @@ window.APP_DATA = {
       "Entrepreneurial ideas are often costly",
       "Entrepreneurial ideas lack social impact"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "entrepreneurial idea",
+       "فكرة ريادية"
+      ],
+      [
+       "traditional idea",
+       "فكرة تقليدية"
+      ],
+      [
+       "creativity",
+       "الإبداع"
+      ]
+     ],
+     "explain": "الفكرة الريادية بتتميز بالإبداع والتجديد، والفكرة التقليدية ماشية على المألوف.",
+     "dup": "190"
     },
     {
      "n": "309",
@@ -3473,7 +7768,22 @@ window.APP_DATA = {
       "Wealth.",
       "Conservation."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "key element",
+       "عنصر أساسي"
+      ],
+      [
+       "innovation",
+       "الابتكار"
+      ],
+      [
+       "wealth",
+       "الثروة"
+      ]
+     ],
+     "explain": "من العناصر الأساسية في الريادة: الابتكار. الثروة نتيجة، والمهمة والحفاظ على الوضع مش عناصر ريادة."
     },
     {
      "n": "310",
@@ -3484,7 +7794,22 @@ window.APP_DATA = {
       "Managing inventory efficiently.",
       "One-time product sales."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "subscription-based",
+       "قائم على الاشتراك"
+      ],
+      [
+       "customer retention",
+       "الحفاظ على العملاء"
+      ],
+      [
+       "service delivery",
+       "تقديم الخدمة"
+      ]
+     ],
+     "explain": "مشروع الاشتراك نجاحه في إن العميل يفضل مشترك، فالتركيز على استمرارية الخدمة والحفاظ على العملاء."
     },
     {
      "n": "311",
@@ -3495,7 +7820,18 @@ window.APP_DATA = {
       "Co-creation",
       "Automated services"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "self-service",
+       "الخدمة الذاتية"
+      ],
+      [
+       "indirect interaction",
+       "تفاعل غير مباشر"
+      ]
+     ],
+     "explain": "الخدمة الذاتية: العميل بيخدم نفسه من غير موظف، فالتفاعل غير مباشر."
     },
     {
      "n": "312",
@@ -3506,7 +7842,18 @@ window.APP_DATA = {
       "Visionary.",
       "Jugglers."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "optimizer",
+       "المتفائل"
+      ],
+      [
+       "optimistic nature",
+       "طبيعة متفائلة"
+      ]
+     ],
+     "explain": "حسب تصنيف المحاضرة، النوع صاحب الطبيعة المتفائلة = Optimizer."
     },
     {
      "n": "313",
@@ -3517,7 +7864,22 @@ window.APP_DATA = {
       "Enterpreunirship.",
       "Invester."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "manager",
+       "المدير"
+      ],
+      [
+       "salary",
+       "راتب"
+      ],
+      [
+       "investor",
+       "المستثمر"
+      ]
+     ],
+     "explain": "اللي بيشتغل دايمًا براتب هو المدير. الريادي ورجل الأعمال دخلهم مرتبط بالنتيجة والمخاطرة، والمستثمر بيربح من استثماره."
     },
     {
      "n": "314",
@@ -3528,7 +7890,18 @@ window.APP_DATA = {
       "Improver.",
       "Analyst."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "improver",
+       "المُحسِّن الأخلاقي"
+      ],
+      [
+       "ethical",
+       "أخلاقي"
+      ]
+     ],
+     "explain": "حسب تصنيف المحاضرة، النوع اللي سلوكه أخلاقي دايمًا = Improver."
     },
     {
      "n": "315",
@@ -3539,7 +7912,22 @@ window.APP_DATA = {
       "Intellectual resources",
       "Financial resources"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "intellectual resources",
+       "الموارد الفكرية"
+      ],
+      [
+       "patents",
+       "براءات الاختراع"
+      ],
+      [
+       "copyrights",
+       "حقوق النشر"
+      ]
+     ],
+     "explain": "براءات الاختراع وحقوق النشر ملكية فكرية = موارد فكرية، مش مادية ولا مالية."
     },
     {
      "n": "316",
@@ -3550,7 +7938,22 @@ window.APP_DATA = {
       "A dedicated sales team.",
       "Community events."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "partner channel",
+       "قناة شريك"
+      ],
+      [
+       "distributor",
+       "موزّع"
+      ],
+      [
+       "own channel",
+       "قناة مملوكة"
+      ]
+     ],
+     "explain": "الموزّع الكبير قناة شريك، لأنك بتوصل للعميل من خلاله. الموقع وفريق البيع المباشر قنوات مملوكة للشركة."
     },
     {
      "n": "317",
@@ -3561,7 +7964,22 @@ window.APP_DATA = {
       "Asset sales",
       "Brokerage fees"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "asset sale",
+       "بيع الأصول"
+      ],
+      [
+       "revenue stream",
+       "مصدر إيراد"
+      ],
+      [
+       "usage fee",
+       "رسوم استخدام"
+      ]
+     ],
+     "explain": "أشهر وأبسط مصدر إيراد هو بيع المنتج نفسه (Asset Sale). الرسوم والترخيص والعمولة مصادر تانية."
     },
     {
      "n": "318",
@@ -3572,7 +7990,22 @@ window.APP_DATA = {
       "Risk taking.",
       "Managing the idea."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "creation",
+       "الإبداع / الخلق"
+      ],
+      [
+       "dedication",
+       "التكريس"
+      ],
+      [
+       "risk taking",
+       "تحمّل المخاطرة"
+      ]
+     ],
+     "explain": "أول خطوة في العملية الريادية هي الإبداع (توليد الفكرة)، وبعدها التكريس والمخاطرة وإدارة الفكرة."
     },
     {
      "n": "319",
@@ -3583,7 +8016,18 @@ window.APP_DATA = {
       "News.",
       "Problems."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "problems",
+       "المشاكل"
+      ],
+      [
+       "ideas",
+       "الأفكار"
+      ]
+     ],
+     "explain": "أفكار المشاريع بتيجي من المشاكل: كل مشكلة حقيقية هي فرصة لحل بيتباع."
     },
     {
      "n": "320",
@@ -3594,7 +8038,22 @@ window.APP_DATA = {
       "Mass market",
       "Diversified market"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "mass market",
+       "السوق الجماهيري"
+      ],
+      [
+       "low-cost airline",
+       "شركة طيران اقتصادي"
+      ],
+      [
+       "niche market",
+       "سوق متخصص"
+      ]
+     ],
+     "explain": "شركات الطيران الاقتصادي بتخدم كل الناس بنفس العرض من غير تخصيص = سوق جماهيري."
     },
     {
      "n": "321",
@@ -3605,7 +8064,18 @@ window.APP_DATA = {
       "Stage 5: Full Launch and Growth",
       "Stage 6: Maturity and Expansion"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "market entry",
+       "دخول السوق"
+      ],
+      [
+       "entrepreneurial life cycle",
+       "دورة حياة المشروع"
+      ]
+     ],
+     "explain": "المرحلة الرابعة في دورة حياة المشروع الريادي هي دخول السوق (Market Entry)."
     },
     {
      "n": "322",
@@ -3616,7 +8086,18 @@ window.APP_DATA = {
       "Medium enterprise.",
       "Mega enterprise."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "wealth",
+       "الثروة"
+      ],
+      [
+       "entrepreneurial enterprise",
+       "مشروع ريادي"
+      ]
+     ],
+     "explain": "المشروع الريادي هو اللي بيبني ثروة كبيرة بسرعة نسبيًا، لأن أفكاره مبتكرة وقابلة للتوسّع."
     },
     {
      "n": "323",
@@ -3627,7 +8108,22 @@ window.APP_DATA = {
       "Intellectual resource reliance",
       "Focused on branding and design"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cost-driven",
+       "مدفوع بالتكلفة"
+      ],
+      [
+       "outsourcing",
+       "الاستعانة بمصادر خارجية"
+      ],
+      [
+       "automation",
+       "الأتمتة"
+      ]
+     ],
+     "explain": "نموذج التكلفة بيركّز على تقليل المصروفات: استعانة بمصادر خارجية وأتمتة، مش علامة فاخرة ولا براندنج."
     },
     {
      "n": "324",
@@ -3638,7 +8134,18 @@ window.APP_DATA = {
       "Customer-segment dependent pricing",
       "Volume-dependent pricing"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "customer-segment dependent pricing",
+       "تسعير حسب شريحة العميل"
+      ],
+      [
+       "dynamic pricing",
+       "تسعير ديناميكي"
+      ]
+     ],
+     "explain": "التسعير اللي بيتغير حسب الشريحة (طلبة، شركات، أفراد) اسمه Customer-segment dependent pricing."
     },
     {
      "n": "325",
@@ -3649,7 +8156,22 @@ window.APP_DATA = {
       "Industrial.",
       "Commercial."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "electronic enterprise",
+       "مشروع إلكتروني"
+      ],
+      [
+       "service",
+       "خدمة"
+      ],
+      [
+       "commercial",
+       "تجاري"
+      ]
+     ],
+     "explain": "طلبات تطبيق إلكتروني بيشتغل أونلاين = مشروع إلكتروني (Electronic)."
     },
     {
      "n": "326",
@@ -3660,7 +8182,18 @@ window.APP_DATA = {
       "Co-creation",
       "Dedicated personal assistance"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "co-creation",
+       "الإبداع المشترك"
+      ],
+      [
+       "direct input",
+       "مساهمة مباشرة"
+      ]
+     ],
+     "explain": "الإبداع المشترك (Co-creation) معناه إن العميل بيساهم مباشرة في تصميم المنتج أو تحسينه."
     },
     {
      "n": "327",
@@ -3671,7 +8204,18 @@ window.APP_DATA = {
       "Simplifying customer acquisition processes.",
       "Increasing margins through dynamic pricing."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "economies of scope",
+       "اقتصاديات النطاق"
+      ],
+      [
+       "multiple products",
+       "منتجات متعددة"
+      ]
+     ],
+     "explain": "اقتصاديات النطاق: تقليل التكلفة بتنويع المنتجات على نفس الموارد، عكس اقتصاديات الحجم اللي بتحتاج كمية أكبر."
     },
     {
      "n": "328",
@@ -3682,7 +8226,22 @@ window.APP_DATA = {
       "Industrial.",
       "Commercial."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "commercial enterprise",
+       "مشروع تجاري"
+      ],
+      [
+       "supermarket",
+       "سوبر ماركت"
+      ],
+      [
+       "industrial",
+       "صناعي"
+      ]
+     ],
+     "explain": "السوبر ماركت مشروع تجاري (بيع وشراء سلع)، مش صناعي ولا إلكتروني ولا خدمي."
     },
     {
      "n": "329",
@@ -3693,7 +8252,22 @@ window.APP_DATA = {
       "Eliminating customer relationships.",
       "Standardizing pricing models."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "partnerships",
+       "الشراكات"
+      ],
+      [
+       "uncertainty",
+       "عدم اليقين"
+      ],
+      [
+       "resources",
+       "الموارد"
+      ]
+     ],
+     "explain": "الشراكات بتتعمل للحصول على موارد مش عندك وتقليل عدم اليقين والمخاطرة."
     },
     {
      "n": "330",
@@ -3704,7 +8278,22 @@ window.APP_DATA = {
       "Convenience-focused",
       "Fixed pricing"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "value proposition",
+       "عرض القيمة"
+      ],
+      [
+       "accessibility",
+       "سهولة الوصول"
+      ],
+      [
+       "usability",
+       "سهولة الاستخدام"
+      ]
+     ],
+     "explain": "القيمة اللي أساسها سهولة الوصول والاستخدام اسمها Convenience-focused (التركيز على الراحة)."
     },
     {
      "n": "331",
@@ -3715,7 +8304,22 @@ window.APP_DATA = {
       "Hard working.",
       "Technical excellence."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "sensitivity to problems",
+       "الحساسية للمشاكل"
+      ],
+      [
+       "creativity",
+       "الإبداع"
+      ],
+      [
+       "firmness",
+       "الصلابة"
+      ]
+     ],
+     "explain": "من مكوّنات الإبداع: الحساسية للمشاكل (إنك تلاحظ المشكلة). الصلابة مش مكوّن، بالعكس المرونة."
     },
     {
      "n": "332",
@@ -3726,7 +8330,18 @@ window.APP_DATA = {
       "To standardize offerings across all markets.",
       "To eliminate redundant business processes."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "segmenting customers",
+       "تقسيم العملاء"
+      ],
+      [
+       "tailor strategies",
+       "تخصيص الاستراتيجيات"
+      ]
+     ],
+     "explain": "هدف التقسيم إنك تعرف احتياجات كل مجموعة وتظبط الاستراتيجية عليها، مش توحيد العرض للكل."
     },
     {
      "n": "333",
@@ -3737,7 +8352,18 @@ window.APP_DATA = {
       "Relies on direct employee-customer interaction.",
       "Applies dynamic pricing exclusively."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "multi-sided platform",
+       "منصة متعددة الأطراف"
+      ],
+      [
+       "mutually dependent",
+       "مترابطين"
+      ]
+     ],
+     "explain": "المنصة متعددة الأطراف بتخدم أكتر من مجموعة عملاء مترابطة ومحتاجة بعض."
     },
     {
      "n": "334",
@@ -3748,7 +8374,18 @@ window.APP_DATA = {
       "Independance.",
       "Easy project."
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "independence",
+       "الاستقلالية"
+      ],
+      [
+       "benefits",
+       "فوائد"
+      ]
+     ],
+     "explain": "من فوائد تأسيس مشروع ريادي: الاستقلالية (تكون انت صاحب القرار)."
     },
     {
      "n": "335",
@@ -3759,7 +8396,18 @@ window.APP_DATA = {
       "Cost.",
       "Bad relation with employees."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "problems",
+       "مشاكل"
+      ],
+      [
+       "sales fluctuation",
+       "تقلب المبيعات"
+      ]
+     ],
+     "explain": "من مشاكل المشروع الريادي: تقلب المبيعات. «مفيش منافسة» مش مشكلة، والمنافسة موجودة دايمًا."
     },
     {
      "n": "336",
@@ -3770,7 +8418,18 @@ window.APP_DATA = {
       "Family business.",
       "Public."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "public",
+       "حكومي / عام"
+      ],
+      [
+       "private",
+       "خاص"
+      ]
+     ],
+     "explain": "نص السؤال في الملف متلخبط (بيتكلم عن تطبيق طلبات وجامعة)، والإجابة في المفتاح «Public». راجعه على السلايد لو ظهر في الامتحان بصيغة أوضح."
     },
     {
      "n": "337",
@@ -3781,7 +8440,22 @@ window.APP_DATA = {
       "Large enterprise.",
       "Mega enterprise."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "small enterprise",
+       "مشروع صغير"
+      ],
+      [
+       "capital",
+       "رأس مال"
+      ],
+      [
+       "employees",
+       "موظفين"
+      ]
+     ],
+     "explain": "حسب تعريف المحاضرة: رأس مال لحد مليون جنيه وعدد عمال لحد 50 = مشروع صغير."
     },
     {
      "n": "338",
@@ -3792,7 +8466,18 @@ window.APP_DATA = {
       "Canvas technique.",
       "Brainstorming."
      ],
-     "a": 3
+     "a": 3,
+     "terms": [
+      [
+       "brainstorming",
+       "العصف الذهني"
+      ],
+      [
+       "group of 6-12",
+       "مجموعة ٦-١٢"
+      ]
+     ],
+     "explain": "التقنية اللي بتتعمل بمجموعة 6-12 واحد لمناقشة مشكلة = العصف الذهني (Brainstorming)."
     },
     {
      "n": "339",
@@ -3803,7 +8488,22 @@ window.APP_DATA = {
       "To determine market pricing strategies.",
       "To establish a legal framework for new businesses."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "Business Model Canvas",
+       "لوحة نموذج العمل"
+      ],
+      [
+       "value proposition",
+       "عرض القيمة"
+      ],
+      [
+       "infrastructure",
+       "البنية الأساسية"
+      ]
+     ],
+     "explain": "هدف الـCanvas إنه يرسم بالبصر عرض القيمة والبنية والعملاء والمالية في صفحة واحدة."
     },
     {
      "n": "340",
@@ -3815,7 +8515,22 @@ window.APP_DATA = {
       "Brokerage fees"
      ],
      "a": 3,
-     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار."
+     "ex": "سؤال بالنفي: ثلاث اختيارات صح وواحد غلط. اقرأه مرتين قبل ما تختار.",
+     "terms": [
+      [
+       "value proposition",
+       "عرض القيمة"
+      ],
+      [
+       "brokerage fees",
+       "عمولة الوساطة"
+      ],
+      [
+       "price sensitivity",
+       "حساسية السعر"
+      ]
+     ],
+     "explain": "السؤال بالنفي: عناصر عرض القيمة جِدّة وتقليل مخاطرة وحساسية سعر. «عمولة الوساطة» مصدر إيراد مش عنصر قيمة."
     },
     {
      "n": "341",
@@ -3826,7 +8541,18 @@ window.APP_DATA = {
       "Multiple unrelated customer segments.",
       "No specific segmentation strategy."
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "niche market",
+       "سوق متخصص"
+      ],
+      [
+       "specialized needs",
+       "احتياجات متخصصة"
+      ]
+     ],
+     "explain": "النيش بيركّز على احتياجات وخصائص عملاء محددين جدًا، مش سوق واسع."
     },
     {
      "n": "342",
@@ -3837,7 +8563,22 @@ window.APP_DATA = {
       "Automated services only.",
       "Customer relationships."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "deliver value",
+       "توصيل القيمة"
+      ],
+      [
+       "own channels",
+       "قنوات مملوكة"
+      ],
+      [
+       "partner channels",
+       "قنوات شركاء"
+      ]
+     ],
+     "explain": "القيمة بتتوصل للعميل بقنواتك أو قنوات شركاء أو الاتنين مع بعض (وده الأكثر شيوعًا)."
     },
     {
      "n": "343",
@@ -3848,7 +8589,18 @@ window.APP_DATA = {
       "Dedicated personal assistance",
       "Co-creation"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "dedicated personal assistance",
+       "مساندة شخصية مخصصة"
+      ],
+      [
+       "sales representative",
+       "مندوب بيع"
+      ]
+     ],
+     "explain": "المندوب المسؤول عن مجموعة عملاء معينة = مساندة شخصية مخصصة (Dedicated Personal Assistance)."
     },
     {
      "n": "344",
@@ -3859,7 +8611,18 @@ window.APP_DATA = {
       "Revenue-driven",
       "Customer-driven"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "cost-driven",
+       "مدفوع بالتكلفة"
+      ],
+      [
+       "no frills",
+       "بدون كماليات"
+      ]
+     ],
+     "explain": "البنية اللي بتقلّل التكلفة وتشيل الكماليات = Cost-driven."
     },
     {
      "n": "345",
@@ -3870,7 +8633,18 @@ window.APP_DATA = {
       "Subscription fee",
       "Licensing"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "subscription fee",
+       "رسوم اشتراك"
+      ],
+      [
+       "continuous access",
+       "وصول مستمر"
+      ]
+     ],
+     "explain": "الاشتراك = العميل بيدفع مقابل وصول مستمر للخدمة (نتفليكس، تطبيقات). مش بيع منتج مرة واحدة."
     },
     {
      "n": "346",
@@ -3881,7 +8655,18 @@ window.APP_DATA = {
       "Market Entry",
       "Maturity and Expansion"
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "opportunity focusing",
+       "التركيز على الفرصة"
+      ],
+      [
+       "commitment of resources",
+       "تخصيص الموارد"
+      ]
+     ],
+     "explain": "بعد التركيز على الفرصة، المرحلة اللي بعدها هي تخصيص الموارد (Commitment of Resources)."
     },
     {
      "n": "347",
@@ -3892,7 +8677,18 @@ window.APP_DATA = {
       "Real-time market pricing",
       "Volume-dependent pricing"
      ],
-     "a": 2
+     "a": 2,
+     "terms": [
+      [
+       "dynamic pricing",
+       "تسعير ديناميكي"
+      ],
+      [
+       "real-time market",
+       "السوق لحظة بلحظة"
+      ]
+     ],
+     "explain": "التسعير الديناميكي بيتغير حسب السوق في اللحظة (طلب/عرض) = Real-time market pricing."
     },
     {
      "n": "348",
@@ -3903,7 +8699,18 @@ window.APP_DATA = {
       "Total costs",
       "Startup costs"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "economies of scale",
+       "اقتصاديات الحجم"
+      ],
+      [
+       "fixed costs",
+       "التكاليف الثابتة"
+      ]
+     ],
+     "explain": "اقتصاديات الحجم بتشتغل على التكاليف الثابتة: بتتوزّع على كمية أكبر فتقل حصة الوحدة."
     },
     {
      "n": "349",
@@ -3914,7 +8721,18 @@ window.APP_DATA = {
       "Operating exclusively in niche markets.",
       "Relying on fixed pricing for all products."
      ],
-     "a": 1
+     "a": 1,
+     "terms": [
+      [
+       "value-driven",
+       "مدفوع بالقيمة"
+      ],
+      [
+       "creating value",
+       "خلق قيمة"
+      ]
+     ],
+     "explain": "النموذج المدفوع بالقيمة بيركّز على تقديم قيمة عالية للمنتج/الخدمة، مش على تقليل التكلفة."
     },
     {
      "n": "350",
@@ -3925,7 +8743,22 @@ window.APP_DATA = {
       "Advertising fees",
       "Usage fees"
      ],
-     "a": 0
+     "a": 0,
+     "terms": [
+      [
+       "fixed cost",
+       "تكلفة ثابتة"
+      ],
+      [
+       "variable cost",
+       "تكلفة متغيرة"
+      ],
+      [
+       "rent",
+       "إيجار"
+      ]
+     ],
+     "explain": "الرواتب والإيجارات تكاليف ثابتة مش بتتغير مع كمية الإنتاج. الخامات والإعلان حسب الاستخدام تكاليف متغيرة."
     }
    ]
   }

@@ -61,6 +61,10 @@
     options: document.getElementById('options'),
     feedback: document.getElementById('feedback'),
     qEx: document.getElementById('qEx'),
+    qDup: document.getElementById('qDup'),
+    study: document.getElementById('studyBlock'),
+    terms: document.getElementById('termsList'),
+    explain: document.getElementById('explainText'),
     mistakesView: document.getElementById('mistakesView'),
     mistakesSummary: document.getElementById('mistakesSummary'),
     mistakeFilters: document.getElementById('mistakeFilters'),
@@ -285,6 +289,35 @@
 
   /* ---------------- quiz ---------------- */
 
+  function renderStudy(q, chosen) {
+    if (chosen === undefined) {
+      el.study.hidden = true;
+      el.terms.innerHTML = '';
+      el.explain.textContent = '';
+      return;
+    }
+    el.terms.innerHTML = '';
+    (q.terms || []).forEach(function (pair) {
+      var li = document.createElement('li');
+      var en = document.createElement('span');
+      en.className = 'term-en';
+      en.dir = 'ltr';
+      en.textContent = pair[0];
+      var eq = document.createElement('span');
+      eq.className = 'term-eq';
+      eq.textContent = '=';
+      var ar = document.createElement('span');
+      ar.className = 'term-ar';
+      ar.textContent = pair[1];
+      li.appendChild(en);
+      li.appendChild(eq);
+      li.appendChild(ar);
+      el.terms.appendChild(li);
+    });
+    el.explain.textContent = q.explain || '';
+    el.study.hidden = !(q.terms && q.terms.length) && !q.explain;
+  }
+
   function renderQuiz(scrollTop) {
     state.view = 'quiz';
     el.quizView.hidden = false;
@@ -364,6 +397,16 @@
       el.qEx.hidden = true;
       el.qEx.textContent = '';
     }
+
+    if (q.dup) {
+      el.qDup.hidden = false;
+      el.qDup.textContent = 'سؤال مكرر في البنك الأصلي — زي Q' + q.dup;
+    } else {
+      el.qDup.hidden = true;
+      el.qDup.textContent = '';
+    }
+
+    renderStudy(q, chosen);
 
     var last = idx === arr.length - 1;
     el.prev.disabled = idx === 0;
@@ -536,6 +579,24 @@
       body.appendChild(qt);
       body.appendChild(c);
       body.appendChild(r);
+      if (it.q.dup) {
+        var du = document.createElement('div');
+        du.className = 'm-dup';
+        du.textContent = 'سؤال مكرر في البنك الأصلي — زي Q' + it.q.dup;
+        body.appendChild(du);
+      }
+      if (it.q.terms && it.q.terms.length) {
+        var mt = document.createElement('div');
+        mt.className = 'm-terms';
+        mt.textContent = it.q.terms.map(function (p) { return p[0] + ' = ' + p[1]; }).join(' · ');
+        body.appendChild(mt);
+      }
+      if (it.q.explain) {
+        var mex = document.createElement('div');
+        mex.className = 'm-explain';
+        mex.textContent = it.q.explain;
+        body.appendChild(mex);
+      }
       if (it.q.ex) {
         var ex = document.createElement('div');
         ex.className = 'm-ex';
