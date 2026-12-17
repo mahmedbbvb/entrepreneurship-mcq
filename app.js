@@ -463,6 +463,7 @@
     });
 
     paintFeedback(q, k, correctPos);
+    renderStudy(q, k);
 
     var st = statsFor(state.scope);
     el.answered.textContent = st.ans + ' مُجاب · ' + st.corr + ' صح';
